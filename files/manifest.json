@@ -1,0 +1,415 @@
+{
+ "eigenface-report": {
+  "file": "files/mat208/eigenface-report.pdf",
+  "thumb": "files/thumbs/eigenface-report.jpg",
+  "pages": 10,
+  "kb": 2296,
+  "landscape": false
+ },
+ "eigenface-slides": {
+  "file": "files/mat208/eigenface-slides.pdf",
+  "thumb": "files/thumbs/eigenface-slides.jpg",
+  "pages": 24,
+  "kb": 5147,
+  "landscape": true
+ },
+ "mat208-assessment": {
+  "file": "files/mat208/mat208-assessment.pdf",
+  "thumb": "files/thumbs/mat208-assessment.jpg",
+  "pages": 6,
+  "kb": 1060,
+  "landscape": false
+ },
+ "mat208-hw1": {
+  "file": "files/mat208/mat208-hw1.pdf",
+  "thumb": "files/thumbs/mat208-hw1.jpg",
+  "pages": 14,
+  "kb": 3562,
+  "landscape": false
+ },
+ "mat209-assessment1": {
+  "file": "files/mat209/mat209-assessment1.pdf",
+  "thumb": "files/thumbs/mat209-assessment1.jpg",
+  "pages": 5,
+  "kb": 1865,
+  "landscape": true
+ },
+ "mat209-assessment1-ai": {
+  "file": "files/mat209/mat209-assessment1-ai.pdf",
+  "thumb": "files/thumbs/mat209-assessment1-ai.jpg",
+  "pages": 2,
+  "kb": 485,
+  "landscape": false
+ },
+ "mat209-assessment2": {
+  "file": "files/mat209/mat209-assessment2.pdf",
+  "thumb": "files/thumbs/mat209-assessment2.jpg",
+  "pages": 5,
+  "kb": 2139,
+  "landscape": false
+ },
+ "mat209-assessment2-ai": {
+  "file": "files/mat209/mat209-assessment2-ai.pdf",
+  "thumb": "files/thumbs/mat209-assessment2-ai.jpg",
+  "pages": 1,
+  "kb": 130,
+  "landscape": false
+ },
+ "mat209-hw2": {
+  "file": "files/mat209/mat209-hw2.pdf",
+  "thumb": "files/thumbs/mat209-hw2.jpg",
+  "pages": 2,
+  "kb": 438,
+  "landscape": false
+ },
+ "mat209-hw3": {
+  "file": "files/mat209/mat209-hw3.pdf",
+  "thumb": "files/thumbs/mat209-hw3.jpg",
+  "pages": 2,
+  "kb": 431,
+  "landscape": false
+ },
+ "mat209-hw4": {
+  "file": "files/mat209/mat209-hw4.pdf",
+  "thumb": "files/thumbs/mat209-hw4.jpg",
+  "pages": 2,
+  "kb": 526,
+  "landscape": false
+ },
+ "zen-master": {
+  "file": "files/mat210/zen-master.pdf",
+  "thumb": "files/thumbs/zen-master.jpg",
+  "pages": 10,
+  "kb": 1327,
+  "landscape": false
+ },
+ "mat210-assessment1": {
+  "file": "files/mat210/mat210-assessment1.pdf",
+  "thumb": "files/thumbs/mat210-assessment1.jpg",
+  "pages": 3,
+  "kb": 508,
+  "landscape": false
+ },
+ "sec101-decision-log": {
+  "file": "files/sec101/sec101-decision-log.pdf",
+  "thumb": "files/thumbs/sec101-decision-log.jpg",
+  "pages": 1,
+  "kb": 60,
+  "landscape": false
+ },
+ "aic101-essays": {
+  "file": "files/aic101/aic101-essays.pdf",
+  "thumb": "files/thumbs/aic101-essays.jpg",
+  "pages": 2,
+  "kb": 713,
+  "landscape": false
+ },
+ "kmeans-report": {
+  "file": "files/aic201/kmeans-report.pdf",
+  "thumb": "files/thumbs/kmeans-report.jpg",
+  "pages": 8,
+  "kb": 335,
+  "landscape": false
+ },
+ "knn-income": {
+  "file": "files/aic201/knn-income.pdf",
+  "thumb": "files/thumbs/knn-income.jpg",
+  "pages": 2,
+  "kb": 77,
+  "landscape": false
+ },
+ "iris-tree": {
+  "file": "files/aic201/iris-tree.pdf",
+  "thumb": "files/thumbs/iris-tree.jpg",
+  "pages": 4,
+  "kb": 299,
+  "landscape": false
+ },
+ "aic201-mindmap": {
+  "file": "files/aic201/aic201-mindmap.pdf",
+  "thumb": "files/thumbs/aic201-mindmap.jpg",
+  "pages": 1,
+  "kb": 67,
+  "landscape": true
+ },
+ "com100-exercise1": {
+  "file": "files/com100/com100-exercise1.pdf",
+  "thumb": "files/thumbs/com100-exercise1.jpg",
+  "pages": 4,
+  "kb": 373,
+  "landscape": false
+ },
+ "com100-outline": {
+  "file": "files/com100/com100-outline.pdf",
+  "thumb": "files/thumbs/com100-outline.jpg",
+  "pages": 7,
+  "kb": 185,
+  "landscape": false
+ },
+ "com100-problem-statement": {
+  "file": "files/com100/com100-problem-statement.pdf",
+  "thumb": "files/thumbs/com100-problem-statement.jpg",
+  "pages": 1,
+  "kb": 64,
+  "landscape": false
+ },
+ "com100-work-breakdown": {
+  "file": "files/com100/com100-work-breakdown.pdf",
+  "thumb": "files/thumbs/com100-work-breakdown.jpg",
+  "pages": 1,
+  "kb": 83,
+  "landscape": true
+ },
+ "chibi-executive-summary": {
+  "file": "files/com104/chibi-executive-summary.pdf",
+  "thumb": "files/thumbs/chibi-executive-summary.jpg",
+  "pages": 2,
+  "kb": 58,
+  "landscape": false
+ },
+ "eni100-frustration-audit": {
+  "file": "files/eni100/eni100-frustration-audit.pdf",
+  "thumb": "files/thumbs/eni100-frustration-audit.jpg",
+  "pages": 1,
+  "kb": 46,
+  "landscape": false
+ },
+ "eni100-end-user-profile": {
+  "file": "files/eni100/eni100-end-user-profile.pdf",
+  "thumb": "files/thumbs/eni100-end-user-profile.jpg",
+  "pages": 3,
+  "kb": 124,
+  "landscape": false
+ },
+ "eni100-journey": {
+  "file": "files/eni100/eni100-journey.pdf",
+  "thumb": "files/thumbs/eni100-journey.jpg",
+  "pages": 3,
+  "kb": 228,
+  "landscape": false
+ },
+ "eni100-tam": {
+  "file": "files/eni100/eni100-tam.pdf",
+  "thumb": "files/thumbs/eni100-tam.jpg",
+  "pages": 2,
+  "kb": 83,
+  "landscape": false
+ },
+ "eni100-spec": {
+  "file": "files/eni100/eni100-spec.pdf",
+  "thumb": "files/thumbs/eni100-spec.jpg",
+  "pages": 2,
+  "kb": 239,
+  "landscape": false
+ },
+ "eni100-competition": {
+  "file": "files/eni100/eni100-competition.pdf",
+  "thumb": "files/thumbs/eni100-competition.jpg",
+  "pages": 1,
+  "kb": 173,
+  "landscape": false
+ },
+ "eni100-coca": {
+  "file": "files/eni100/eni100-coca.pdf",
+  "thumb": "files/thumbs/eni100-coca.jpg",
+  "pages": 4,
+  "kb": 232,
+  "landscape": false
+ },
+ "eni100-business-model": {
+  "file": "files/eni100/eni100-business-model.pdf",
+  "thumb": "files/thumbs/eni100-business-model.jpg",
+  "pages": 5,
+  "kb": 2551,
+  "landscape": false
+ },
+ "hcd501-audit": {
+  "file": "files/hcd501/hcd501-audit.pdf",
+  "thumb": "files/thumbs/hcd501-audit.jpg",
+  "pages": 2,
+  "kb": 68,
+  "landscape": false
+ },
+ "hcd501-interventions": {
+  "file": "files/hcd501/hcd501-interventions.pdf",
+  "thumb": "files/thumbs/hcd501-interventions.jpg",
+  "pages": 2,
+  "kb": 102,
+  "landscape": false
+ },
+ "hcd501-ud-pitch": {
+  "file": "files/hcd501/hcd501-ud-pitch.pdf",
+  "thumb": "files/thumbs/hcd501-ud-pitch.jpg",
+  "pages": 12,
+  "kb": 209,
+  "landscape": true
+ },
+ "urd-final-report": {
+  "file": "files/urd/urd-final-report.pdf",
+  "thumb": "files/thumbs/urd-final-report.jpg",
+  "pages": 15,
+  "kb": 1121,
+  "landscape": false
+ },
+ "urd-proposal": {
+  "file": "files/urd/urd-proposal.pdf",
+  "thumb": "files/thumbs/urd-proposal.jpg",
+  "pages": 8,
+  "kb": 979,
+  "landscape": false
+ },
+ "urd-midterm": {
+  "file": "files/urd/urd-midterm.pdf",
+  "thumb": "files/thumbs/urd-midterm.jpg",
+  "pages": 5,
+  "kb": 207,
+  "landscape": false
+ },
+ "urd-game-slides": {
+  "file": "files/urd/urd-game-slides.pdf",
+  "thumb": "files/thumbs/urd-game-slides.jpg",
+  "pages": 13,
+  "kb": 2054,
+  "landscape": true
+ },
+ "urd-pitch": {
+  "file": "files/urd/urd-pitch.pdf",
+  "thumb": "files/thumbs/urd-pitch.jpg",
+  "pages": 33,
+  "kb": 2363,
+  "landscape": true
+ },
+ "urd-poster": {
+  "file": "files/urd/urd-poster.pdf",
+  "thumb": "files/thumbs/urd-poster.jpg",
+  "pages": 1,
+  "kb": 5199,
+  "landscape": false
+ },
+ "urd-game-doc": {
+  "file": "files/urd/urd-game-doc.pdf",
+  "thumb": "files/thumbs/urd-game-doc.jpg",
+  "pages": 1,
+  "kb": 790,
+  "landscape": false
+ },
+ "urd-technical": {
+  "file": "files/urd/urd-technical.pdf",
+  "thumb": "files/thumbs/urd-technical.jpg",
+  "pages": 6,
+  "kb": 112,
+  "landscape": false
+ },
+ "urd-network-slides": {
+  "file": "files/urd/urd-network-slides.pdf",
+  "thumb": "files/thumbs/urd-network-slides.jpg",
+  "pages": 5,
+  "kb": 3752,
+  "landscape": true
+ },
+ "urd-network-info": {
+  "file": "files/urd/urd-network-info.pdf",
+  "thumb": "files/thumbs/urd-network-info.jpg",
+  "pages": 2,
+  "kb": 119,
+  "landscape": false
+ },
+ "urd-network-doc": {
+  "file": "files/urd/urd-network-doc.pdf",
+  "thumb": "files/thumbs/urd-network-doc.jpg",
+  "pages": 2,
+  "kb": 61,
+  "landscape": false
+ },
+ "urd-map-design": {
+  "file": "files/urd/urd-map-design.pdf",
+  "thumb": "files/thumbs/urd-map-design.jpg",
+  "pages": 6,
+  "kb": 2768,
+  "landscape": true
+ },
+ "urd-character-profiles": {
+  "file": "files/urd/urd-character-profiles.pdf",
+  "thumb": "files/thumbs/urd-character-profiles.jpg",
+  "pages": 5,
+  "kb": 1804,
+  "landscape": false
+ },
+ "urd-character-movesets": {
+  "file": "files/urd/urd-character-movesets.pdf",
+  "thumb": "files/thumbs/urd-character-movesets.jpg",
+  "pages": 5,
+  "kb": 2438,
+  "landscape": true
+ },
+ "urd-backup-slides": {
+  "file": "files/urd/urd-backup-slides.pdf",
+  "thumb": "files/thumbs/urd-backup-slides.jpg",
+  "pages": 6,
+  "kb": 689,
+  "landscape": true
+ },
+ "cert-cs50p": {
+  "file": "files/certificates/cert-cs50p.pdf",
+  "thumb": "files/thumbs/cert-cs50p.jpg",
+  "pages": 1,
+  "kb": 414,
+  "landscape": true
+ },
+ "cert-aice-warp": {
+  "file": "files/certificates/cert-aice-warp.pdf",
+  "thumb": "files/thumbs/cert-aice-warp.jpg",
+  "pages": 1,
+  "kb": 8025,
+  "landscape": true
+ },
+ "cert-unicorn": {
+  "file": "files/certificates/cert-unicorn.pdf",
+  "thumb": "files/thumbs/cert-unicorn.jpg",
+  "pages": 1,
+  "kb": 177,
+  "landscape": false
+ },
+ "cert-animation": {
+  "file": "files/certificates/cert-animation.pdf",
+  "thumb": "files/thumbs/cert-animation.jpg",
+  "pages": 1,
+  "kb": 280,
+  "landscape": true
+ },
+ "cert-gamejam": {
+  "file": "files/certificates/cert-gamejam.pdf",
+  "thumb": "files/thumbs/cert-gamejam.jpg",
+  "pages": 1,
+  "kb": 2564,
+  "landscape": true
+ },
+ "brainogic-slides": {
+  "file": "files/camps/brainogic-slides.pdf",
+  "thumb": "files/thumbs/brainogic-slides.jpg",
+  "pages": 18,
+  "kb": 3400,
+  "landscape": true
+ },
+ "winsight-slides": {
+  "file": "files/camps/winsight-slides.pdf",
+  "thumb": "files/thumbs/winsight-slides.jpg",
+  "pages": 15,
+  "kb": 2183,
+  "landscape": true
+ },
+ "animation-slides": {
+  "file": "files/camps/animation-slides.pdf",
+  "thumb": "files/thumbs/animation-slides.jpg",
+  "pages": 5,
+  "kb": 1089,
+  "landscape": true
+ },
+ "chart-ends-slides": {
+  "file": "files/camps/chart-ends-slides.pdf",
+  "thumb": "files/thumbs/chart-ends-slides.jpg",
+  "pages": 5,
+  "kb": 667,
+  "landscape": true
+ }
+}
