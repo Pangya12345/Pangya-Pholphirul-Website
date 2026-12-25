@@ -411,5 +411,180 @@
   "pages": 5,
   "kb": 667,
   "landscape": true
+ },
+ "nb-sec101": {
+  "file": "files/code/nb-sec101.pdf",
+  "thumb": "files/thumbs/nb-sec101.jpg",
+  "pages": 8,
+  "kb": 298,
+  "landscape": false
+ },
+ "nb-kmeans": {
+  "file": "files/code/nb-kmeans.pdf",
+  "thumb": "files/thumbs/nb-kmeans.jpg",
+  "pages": 9,
+  "kb": 379,
+  "landscape": false
+ },
+ "nb-svd": {
+  "file": "files/code/nb-svd.pdf",
+  "thumb": "files/thumbs/nb-svd.jpg",
+  "pages": 4,
+  "kb": 192,
+  "landscape": false
+ },
+ "code-brain-sim": {
+  "file": "files/code/code-brain-sim.pdf",
+  "thumb": "files/thumbs/code-brain-sim.jpg",
+  "pages": 25,
+  "kb": 339,
+  "landscape": false
+ },
+ "code-neuroecon": {
+  "file": "files/code/code-neuroecon.pdf",
+  "thumb": "files/thumbs/code-neuroecon.jpg",
+  "pages": 17,
+  "kb": 289,
+  "landscape": false
+ },
+ "code-cs50p": {
+  "file": "files/code/code-cs50p.pdf",
+  "thumb": "files/thumbs/code-cs50p.jpg",
+  "pages": 25,
+  "kb": 398,
+  "landscape": false
+ },
+ "code-udemy100": {
+  "file": "files/code/code-udemy100.pdf",
+  "thumb": "files/thumbs/code-udemy100.jpg",
+  "pages": 53,
+  "kb": 810,
+  "landscape": false
+ },
+ "code-c": {
+  "file": "files/code/code-c.pdf",
+  "thumb": "files/thumbs/code-c.jpg",
+  "pages": 1,
+  "kb": 39,
+  "landscape": false
+ },
+ "code-door-house": {
+  "file": "files/code/code-door-house.pdf",
+  "thumb": "files/thumbs/code-door-house.jpg",
+  "pages": 47,
+  "kb": 557,
+  "landscape": false
+ },
+ "code-furious-fuel": {
+  "file": "files/code/code-furious-fuel.pdf",
+  "thumb": "files/thumbs/code-furious-fuel.jpg",
+  "pages": 83,
+  "kb": 1058,
+  "landscape": false
+ },
+ "code-haggle": {
+  "file": "files/code/code-haggle.pdf",
+  "thumb": "files/thumbs/code-haggle.jpg",
+  "pages": 49,
+  "kb": 776,
+  "landscape": false
+ },
+ "code-phaser": {
+  "file": "files/code/code-phaser.pdf",
+  "thumb": "files/thumbs/code-phaser.jpg",
+  "pages": 6,
+  "kb": 127,
+  "landscape": false
+ },
+ "code-chart-ends": {
+  "file": "files/code/code-chart-ends.pdf",
+  "thumb": "files/thumbs/code-chart-ends.jpg",
+  "pages": 36,
+  "kb": 440,
+  "landscape": false
+ },
+ "code-chibi": {
+  "file": "files/code/code-chibi.pdf",
+  "thumb": "files/thumbs/code-chibi.jpg",
+  "pages": 129,
+  "kb": 1691,
+  "landscape": false
+ },
+ "chibi-gdd-knockback": {
+  "file": "files/urd/chibi-gdd-knockback.pdf",
+  "thumb": "files/thumbs/chibi-gdd-knockback.jpg",
+  "pages": 10,
+  "kb": 386,
+  "landscape": false
+ },
+ "chibi-adr-1": {
+  "file": "files/urd/chibi-adr-1.pdf",
+  "thumb": "files/thumbs/chibi-adr-1.jpg",
+  "pages": 7,
+  "kb": 229,
+  "landscape": false
+ },
+ "chibi-adr-2": {
+  "file": "files/urd/chibi-adr-2.pdf",
+  "thumb": "files/thumbs/chibi-adr-2.jpg",
+  "pages": 7,
+  "kb": 229,
+  "landscape": false
+ },
+ "chibi-net-summary": {
+  "file": "files/urd/chibi-net-summary.pdf",
+  "thumb": "files/thumbs/chibi-net-summary.jpg",
+  "pages": 6,
+  "kb": 343,
+  "landscape": false
+ },
+ "chibi-skill-flow": {
+  "file": "files/urd/chibi-skill-flow.pdf",
+  "thumb": "files/thumbs/chibi-skill-flow.jpg",
+  "pages": 7,
+  "kb": 125,
+  "landscape": false
+ },
+ "chibi-sfx-spec": {
+  "file": "files/urd/chibi-sfx-spec.pdf",
+  "thumb": "files/thumbs/chibi-sfx-spec.jpg",
+  "pages": 23,
+  "kb": 744,
+  "landscape": false
+ },
+ "chibi-sfx-events": {
+  "file": "files/urd/chibi-sfx-events.pdf",
+  "thumb": "files/thumbs/chibi-sfx-events.jpg",
+  "pages": 10,
+  "kb": 448,
+  "landscape": false
+ },
+ "chibi-localization": {
+  "file": "files/urd/chibi-localization.pdf",
+  "thumb": "files/thumbs/chibi-localization.jpg",
+  "pages": 4,
+  "kb": 173,
+  "landscape": false
+ },
+ "chibi-perf-audit": {
+  "file": "files/urd/chibi-perf-audit.pdf",
+  "thumb": "files/thumbs/chibi-perf-audit.jpg",
+  "pages": 8,
+  "kb": 329,
+  "landscape": false
+ },
+ "chibi-web-loading": {
+  "file": "files/urd/chibi-web-loading.pdf",
+  "thumb": "files/thumbs/chibi-web-loading.jpg",
+  "pages": 4,
+  "kb": 172,
+  "landscape": false
+ },
+ "chibi-map-sheet": {
+  "file": "files/urd/chibi-map-sheet.pdf",
+  "thumb": "files/thumbs/chibi-map-sheet.jpg",
+  "pages": 6,
+  "kb": 1219,
+  "landscape": true
  }
 }

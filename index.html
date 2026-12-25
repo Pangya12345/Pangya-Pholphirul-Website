@@ -6,41 +6,44 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pangya Pholphirul</title>
-<meta name="description" content="Pangya Pholphirul: computational neuroscience, neural computing, brain-inspired AI and software engineering. Research, projects, CMKL University work, certificates, tennis and life beyond the lab.">
+<meta name="description" content="Pangya Pholphirul — computational neuroscience, neural computing, brain-inspired AI and software engineering. Projects, research, CMKL University competencies, tennis and life beyond the lab.">
 <meta property="og:title" content="Pangya Pholphirul">
 <meta property="og:description" content="Computational neuroscience, neural computing and everything I've built.">
 <meta property="og:image" content="images/profile.jpg">
-<meta name="theme-color" content="#0F4C81">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F4C81'/%3E%3Cg stroke='%23fff' stroke-width='3' fill='none'%3E%3Cpath d='M18 40 L30 22 L44 30 L36 46 Z'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Ccircle cx='18' cy='40' r='5'/%3E%3Ccircle cx='30' cy='22' r='5'/%3E%3Ccircle cx='44' cy='30' r='5'/%3E%3Ccircle cx='36' cy='46' r='5'/%3E%3C/g%3E%3C/svg%3E">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="css/site.css">
 <script src="js/lucide.min.js" defer></script>
 <script src="js/docs.js" defer></script>
+<script src="js/media.js" defer></script>
 <script src="js/app.js" defer></script>
 </head>
 
 <body class="font-sans">
-<a href="#about" class="skip-link">Skip to content</a>
 
-<!-- ============ NAVBAR ============ -->
-<header id="topbar" class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-transparent transition-colors">
-  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4" aria-label="Main">
-    <a href="#about" class="flex items-center gap-2.5 shrink-0">
-      <span class="w-8 h-8 rounded-lg bg-accent text-white grid place-items-center text-[13px] font-bold tracking-tight">PP</span>
-      <span class="font-semibold text-[16px] tracking-tight text-ink" data-i18n="name">Pangya Pholphirul</span>
-    </a>
-    <div id="navLinks" class="hidden lg:flex items-center gap-1 text-[14px]">
-      <a href="#research" class="nav-link" data-i18n="nav.research">Research</a>
-      <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
-      <a href="#cmkl" class="nav-link" data-i18n="nav.cmkl">CMKL Work</a>
-      <a href="#certificates" class="nav-link" data-i18n="nav.certificates">Certificates</a>
-      <a href="#life" class="nav-link" data-i18n="nav.life">Athletics &amp; Life</a>
-      <a href="#cv" class="nav-link" data-i18n="nav.cv">CV</a>
+<!-- =========================================================
+     1. NAVBAR
+     ========================================================= -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-line/70">
+  <nav class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between gap-4" aria-label="Main">
+    <a href="#about" class="font-semibold text-[17px] tracking-tight text-ink shrink-0" data-i18n="name">Pangya Pholphirul</a>
+
+    <div class="hidden lg:flex items-center gap-5 text-[14px] text-muted">
+      <a href="#about" class="hover:text-accent" data-i18n="nav.about">About</a>
+      <a href="#research" class="hover:text-accent" data-i18n="nav.research">Research</a>
+      <a href="#projects" class="hover:text-accent" data-i18n="nav.projects">Projects</a>
+      <a href="#competencies" class="hover:text-accent" data-i18n="nav.competencies">CMKL Competencies</a>
+      <a href="#athletics" class="hover:text-accent" data-i18n="nav.athletics">Athletics &amp; Life</a>
+      <a href="#recognition" class="hover:text-accent" data-i18n="nav.recognition">Recognition</a>
+      <a href="#cv" class="hover:text-accent" data-i18n="nav.cv">CV</a>
     </div>
+
     <div class="flex items-center gap-2">
-      <div class="flex items-center rounded-full border border-line bg-white p-0.5 text-[12.5px] font-mono" role="group" aria-label="Language">
+      <div class="flex items-center rounded-full border border-line p-0.5 text-[12.5px] font-mono" role="group" aria-label="Language">
         <button type="button" class="lang-btn px-2.5 py-1 rounded-full" data-lang="en" aria-pressed="true">EN</button>
         <button type="button" class="lang-btn px-2.5 py-1 rounded-full" data-lang="th" aria-pressed="false">TH</button>
       </div>
@@ -50,13 +53,13 @@
     </div>
   </nav>
   <div id="mobileMenu" class="lg:hidden hidden border-t border-line bg-white">
-    <div class="max-w-6xl mx-auto px-5 py-3 grid grid-cols-2 gap-1 text-[15px]">
+    <div class="max-w-5xl mx-auto px-5 py-3 flex flex-col gap-1 text-[15px]">
       <a href="#about" class="py-2" data-i18n="nav.about">About</a>
       <a href="#research" class="py-2" data-i18n="nav.research">Research</a>
       <a href="#projects" class="py-2" data-i18n="nav.projects">Projects</a>
-      <a href="#cmkl" class="py-2" data-i18n="nav.cmkl">CMKL Work</a>
-      <a href="#certificates" class="py-2" data-i18n="nav.certificates">Certificates</a>
-      <a href="#life" class="py-2" data-i18n="nav.life">Athletics &amp; Life</a>
+      <a href="#competencies" class="py-2" data-i18n="nav.competencies">CMKL Competencies</a>
+      <a href="#athletics" class="py-2" data-i18n="nav.athletics">Athletics &amp; Life</a>
+      <a href="#recognition" class="py-2" data-i18n="nav.recognition">Recognition</a>
       <a href="#cv" class="py-2" data-i18n="nav.cv">CV</a>
     </div>
   </div>
@@ -64,215 +67,261 @@
 
 <main>
 
-<!-- ============ HERO / ABOUT ============ -->
-<section id="about" class="hero relative overflow-hidden">
-  <svg class="neural-bg right-[-140px] top-[-20px] w-[760px] h-[600px] hidden sm:block" viewBox="0 0 720 560" fill="none" stroke="#0F4C81" stroke-width="1.4" aria-hidden="true">
+<!-- =========================================================
+     2. HERO / ABOUT
+     ========================================================= -->
+<section id="about" class="relative overflow-hidden">
+  <!-- Subtle static brain / neural-network illustration (hero only) -->
+  <svg class="neural-bg right-[-120px] top-[-10px] w-[720px] h-[560px] hidden sm:block" viewBox="0 0 720 560" fill="none" stroke="#0F4C81" stroke-width="1.4" aria-hidden="true">
+    <!-- brain outline (lateral view) -->
     <path d="M160 300 C130 240 150 170 210 130 C250 90 320 70 380 82 C430 60 510 70 555 110 C610 140 640 200 628 260 C640 310 615 360 570 380 C545 420 490 440 440 425 C410 450 350 455 315 430 C270 445 215 420 200 380 C170 365 155 335 160 300 Z"/>
-    <path d="M470 425 C500 470 560 470 585 430"/><path d="M430 430 C432 470 440 500 452 530"/><path d="M405 432 C405 470 410 505 420 532"/>
-    <path d="M230 160 C270 190 280 240 255 290"/><path d="M310 100 C330 150 360 180 350 240 C345 280 370 310 410 320"/>
-    <path d="M420 85 C410 130 440 160 470 175 C500 190 505 230 490 265"/><path d="M520 110 C510 150 545 180 580 190"/>
+    <!-- cerebellum + brainstem -->
+    <path d="M470 425 C500 470 560 470 585 430"/>
+    <path d="M430 430 C432 470 440 500 452 530"/>
+    <path d="M405 432 C405 470 410 505 420 532"/>
+    <!-- sulci -->
+    <path d="M230 160 C270 190 280 240 255 290"/>
+    <path d="M310 100 C330 150 360 180 350 240 C345 280 370 310 410 320"/>
+    <path d="M420 85 C410 130 440 160 470 175 C500 190 505 230 490 265"/>
+    <path d="M520 110 C510 150 545 180 580 190"/>
     <path d="M200 330 C250 320 300 340 330 370 C360 395 410 395 450 380 C490 365 540 370 575 350"/>
-    <path d="M290 290 C320 270 360 275 380 300"/><path d="M520 290 C550 270 590 280 610 300"/>
+    <path d="M290 290 C320 270 360 275 380 300"/>
+    <path d="M520 290 C550 270 590 280 610 300"/>
+    <!-- synapses -->
     <g stroke-width="1">
       <path d="M250 220 L330 160 L420 200 L500 150 L580 230 L520 300 L430 270 L350 300 L250 220"/>
       <path d="M330 160 L350 300 M420 200 L430 270 M500 150 L520 300 M250 220 L430 270 M420 200 L580 230 M350 300 L300 380 L430 270 M520 300 L470 380 L430 270 M300 380 L470 380"/>
       <path d="M580 230 L660 180 M580 230 L690 260 M470 380 L560 500 M300 380 L180 470 M250 220 L120 180 M500 150 L600 40 M330 160 L260 40"/>
     </g>
+    <!-- neurons -->
     <g fill="#0F4C81" stroke="none">
-      <circle cx="250" cy="220" r="6"/><circle cx="330" cy="160" r="7"/><circle cx="420" cy="200" r="8"/><circle cx="500" cy="150" r="6"/>
-      <circle cx="580" cy="230" r="7"/><circle cx="520" cy="300" r="6"/><circle cx="430" cy="270" r="9"/><circle cx="350" cy="300" r="6"/>
-      <circle cx="300" cy="380" r="5"/><circle cx="470" cy="380" r="6"/><circle cx="660" cy="180" r="4"/><circle cx="690" cy="260" r="4"/>
-      <circle cx="560" cy="500" r="4"/><circle cx="180" cy="470" r="4"/><circle cx="120" cy="180" r="4"/><circle cx="600" cy="40" r="4"/><circle cx="260" cy="40" r="4"/>
+      <circle cx="250" cy="220" r="6"/><circle cx="330" cy="160" r="7"/><circle cx="420" cy="200" r="8"/>
+      <circle cx="500" cy="150" r="6"/><circle cx="580" cy="230" r="7"/><circle cx="520" cy="300" r="6"/>
+      <circle cx="430" cy="270" r="9"/><circle cx="350" cy="300" r="6"/><circle cx="300" cy="380" r="5"/>
+      <circle cx="470" cy="380" r="6"/><circle cx="660" cy="180" r="4"/><circle cx="690" cy="260" r="4"/>
+      <circle cx="560" cy="500" r="4"/><circle cx="180" cy="470" r="4"/><circle cx="120" cy="180" r="4"/>
+      <circle cx="600" cy="40" r="4"/><circle cx="260" cy="40" r="4"/>
     </g>
   </svg>
 
-  <div class="relative max-w-6xl mx-auto px-5 pt-14 pb-14 md:pt-20 md:pb-16 grid md:grid-cols-[240px_1fr] gap-10 md:gap-16">
-    <div class="flex flex-col items-center md:items-start gap-5">
-      <div class="profile-ring">
-        <img src="images/profile.jpg" alt="Portrait of Pangya Pholphirul at CMKL University" width="180" height="180" class="w-[180px] h-[180px] rounded-full object-cover">
-      </div>
-      <div id="socialLinks" class="flex items-center gap-2"></div>
-      <div class="flex flex-wrap justify-center md:justify-start gap-2">
-        <a href="#projects" class="btn-primary"><i data-lucide="layers" class="w-4 h-4"></i><span data-i18n="hero.explore">Explore my work</span></a>
-        <a href="#cv" class="btn-ghost"><i data-lucide="file-text" class="w-4 h-4"></i><span data-i18n="cvButton">CV</span></a>
-      </div>
-    </div>
+  <div class="relative max-w-5xl mx-auto px-5 pt-10 pb-16 md:pt-16 md:pb-24">
+    <!-- Portrait + name, in the style of a leadership bio page -->
+    <div class="grid md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] gap-10 md:gap-14 items-center">
+      <figure class="hero-portrait">
+        <img src="images/portrait.jpg" alt="Pangya Pholphirul in front of the Carnegie Mellon University CMKL Thailand sign" width="1080" height="900"
+             class="w-full aspect-[6/5] object-cover rounded-[28px]">
+        <figcaption class="hero-badge"><i data-lucide="trophy" class="w-4 h-4 text-amber-500"></i><span data-i18n="hero.badge">Former Thailand National Junior Tennis Player</span></figcaption>
+      </figure>
 
-    <div>
-      <p class="eyebrow"><span class="pulse-dot"></span><span data-i18n="hero.kicker">Personal Digital Home</span></p>
-      <h1 class="mt-3 text-[40px] leading-[1.05] md:text-[56px] font-extrabold tracking-tight text-ink" data-i18n="name">Pangya Pholphirul</h1>
-      <p class="mt-2 text-muted text-[15px]" data-i18n="altName">ปังยะ ผลพิรุฬห์</p>
-      <p class="mt-4 text-[18px] md:text-[20px] font-medium text-ink/90 leading-snug max-w-2xl" data-i18n="hero.tagline">Exploring how brains compute, and building the models, tools and games to show it.</p>
-      <p class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-[14.5px]">
-        <i data-lucide="graduation-cap" class="w-4 h-4 text-accent"></i>
-        <span class="font-medium">CMKL University</span>
-        <span class="text-muted" data-i18n="affiliation">· Interdisciplinary AI &amp; Computer Engineering (Competency-based)</span>
-      </p>
-
-      <div id="stats" class="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
-
-      <div id="bio" class="mt-8 space-y-4 text-[15.5px] leading-relaxed text-ink/90 max-w-3xl"></div>
-
-      <div class="mt-8 grid lg:grid-cols-2 gap-4">
-        <div class="panel">
-          <p class="panel-title"><span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span><span data-i18n="now.title">Now</span></p>
-          <ul id="nowList" class="mt-3 space-y-2 text-[14px] text-ink/90"></ul>
-        </div>
-        <div class="panel">
-          <p class="panel-title"><i data-lucide="target" class="w-3.5 h-3.5"></i><span data-i18n="focus.title">Areas of Focus</span></p>
-          <ul id="focusList" class="mt-3 grid sm:grid-cols-2 gap-x-5 gap-y-2 text-[14px]"></ul>
+      <div>
+        <p class="section-num" data-i18n="hero.kicker">Personal Digital Home</p>
+        <h1 class="display-name text-ink mt-4" data-i18n="name">Pangya Pholphirul</h1>
+        <p class="mt-2 text-muted text-[16px]" data-i18n="altName">ปังยะ ผลพิรุฬห์</p>
+        <p class="hero-role mt-6" data-i18n="hero.role">Engineer &amp; Researcher in Computational Neuroscience</p>
+        <p class="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-[15px] text-ink">
+          <i data-lucide="graduation-cap" class="w-4 h-4 text-accent"></i>
+          <span class="font-medium">CMKL University</span>
+          <span class="text-muted" data-i18n="affiliation">· Interdisciplinary AI &amp; Computer Engineering (Competency-based)</span>
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a id="cvButton" href="#cv" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-accent text-white text-[14px] font-medium hover:bg-accent-dark transition shadow-[0_8px_24px_-10px_rgba(15,76,129,.6)]">
+            <i data-lucide="file-text" class="w-4 h-4"></i><span data-i18n="cvButton">CV / Resume</span>
+          </a>
+          <a href="#projects" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-line bg-white text-[14px] font-medium text-ink hover:border-accent hover:text-accent transition">
+            <span data-i18n="hero.explore">See my work</span><i data-lucide="arrow-down" class="w-4 h-4"></i>
+          </a>
+          <div id="socialLinks" class="flex items-center gap-2"></div>
         </div>
       </div>
     </div>
+
+    <!-- Bio + side panel -->
+    <div class="mt-16 md:mt-20 grid md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] gap-10 md:gap-14">
+      <div>
+        <p class="section-num" data-i18n="hero.about">About</p>
+        <div id="bio" class="mt-5 space-y-5 text-[16.5px] leading-[1.8] text-ink/90"></div>
+      </div>
+      <aside class="space-y-6">
+        <div class="rounded-2xl border border-line bg-card/80 p-5">
+          <p class="section-label flex items-center gap-2"><span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span><span data-i18n="now.title">Now</span></p>
+          <ul id="nowList" class="mt-3 space-y-2 text-[14.5px] text-ink/90"></ul>
+        </div>
+        <div class="rounded-2xl border border-line p-5">
+          <h2 class="section-label" data-i18n="focus.title">Areas of Focus</h2>
+          <ul id="focusList" class="mt-3 grid gap-y-2.5 text-[14.5px]"></ul>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Pull quote -->
+    <figure class="pull-quote mt-16 md:mt-20">
+      <blockquote lang="th">“นักหวดผู้มี ‘หัวใจนักสู้’”</blockquote>
+      <figcaption class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-[14px] text-muted">
+        <span data-i18n="quote.by">Lawn Tennis Association of Thailand, feature article</span>
+        <a href="https://share.google/QXnc06FEPEyi9Gvie" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-accent hover:underline"><span data-i18n="quote.read">Read the article</span><i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+      </figcaption>
+    </figure>
   </div>
 </section>
 
-<!-- ============ 01 RESEARCH ============ -->
-<section id="research" class="section">
-  <div class="max-w-6xl mx-auto px-5">
-    <header class="section-head">
-      <span class="section-num">01</span>
-      <div><h2 class="section-title" data-i18n="research.title">Research &amp; Explorations</h2>
-      <p class="section-sub" data-i18n="research.subtitle">Computational neuroscience, neural computing and brain-inspired AI: the questions I keep coming back to, and the models I build to explore them.</p></div>
-    </header>
-    <div id="researchList" class="mt-10 grid gap-5"></div>
+<!-- =========================================================
+     3. RESEARCH & EXPLORATIONS
+     ========================================================= -->
+<section id="research" class="border-t border-line">
+  <div class="max-w-5xl mx-auto px-5 py-16">
+    <p class="section-num">01</p>
+    <h2 class="section-title" data-i18n="research.title">Research &amp; Explorations</h2>
+    <p class="mt-2 text-muted max-w-2xl" data-i18n="research.subtitle">Computational neuroscience, neural computing and brain-inspired AI: the questions I keep coming back to, and the models I build to explore them.</p>
+    <div id="researchList" class="mt-10 space-y-5"></div>
   </div>
 </section>
 
-<!-- ============ 02 PROJECTS ============ -->
-<section id="projects" class="section section-tint">
-  <div class="max-w-6xl mx-auto px-5">
-    <header class="section-head">
-      <span class="section-num">02</span>
-      <div><h2 class="section-title" data-i18n="projects.title">Everything I've Built</h2>
-      <p class="section-sub" data-i18n="projects.subtitle">Simulations, machine learning, games, software, ventures and films. Open any project to see the real work: reports, slides and files, with code links underneath.</p></div>
-    </header>
+<!-- =========================================================
+     4. PROJECTS & GITHUB ARCHIVE
+     ========================================================= -->
+<section id="projects" class="border-t border-line">
+  <div class="max-w-5xl mx-auto px-5 py-16">
+    <p class="section-num">02</p>
+    <h2 class="section-title" data-i18n="projects.title">Everything I've Built</h2>
+    <p class="mt-2 text-muted max-w-2xl" data-i18n="projects.subtitle">Projects &amp; GitHub archive: simulations, machine learning, software, games and creative builds, all in one searchable place.</p>
+
     <div class="mt-8 flex flex-col gap-4">
-      <label class="search">
+      <label class="relative block">
         <span class="sr-only" data-i18n="search.label">Search</span>
-        <i data-lucide="search" class="w-4 h-4"></i>
-        <input id="projectSearch" type="search" autocomplete="off" data-i18n-placeholder="projects.search" placeholder="Search projects, tools, topics…">
+        <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+        <input id="projectSearch" type="search" autocomplete="off"
+               class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-line bg-white text-[15px] placeholder:text-slate-400 focus:border-accent outline-none"
+               data-i18n-placeholder="projects.search" placeholder="Search projects, tools, topics…">
       </label>
       <div id="projectTabs" class="scroll-x flex gap-2 pb-1" role="group" aria-label="Project categories"></div>
       <p id="projectCount" class="text-[13px] font-mono text-muted" aria-live="polite"></p>
     </div>
+
     <div id="projectGrid" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
     <p id="projectEmpty" class="hidden mt-10 text-center text-muted" data-i18n="empty">Nothing matches that search yet.</p>
     <div class="mt-8 flex justify-center gap-3" id="projectMoreWrap">
-      <button type="button" id="projectMore" class="btn-ghost" data-i18n="loadMore">Load more</button>
-      <button type="button" id="projectAll" class="btn-text" data-i18n="showAll">Show all</button>
+      <button type="button" id="projectMore" class="px-5 py-2 rounded-lg border border-line text-[14px] hover:border-accent hover:text-accent" data-i18n="loadMore">Load more</button>
+      <button type="button" id="projectAll" class="px-5 py-2 rounded-lg text-[14px] text-muted hover:text-accent" data-i18n="showAll">Show all</button>
     </div>
   </div>
 </section>
 
-<!-- ============ 03 CMKL WORK ============ -->
-<section id="cmkl" class="section">
-  <div class="max-w-6xl mx-auto px-5">
-    <header class="section-head">
-      <span class="section-num">03</span>
-      <div class="flex-1"><h2 class="section-title" data-i18n="cmkl.title">CMKL University Work &amp; Competencies</h2>
-      <p class="section-sub" data-i18n="cmkl.subtitle">CMKL teaches through competencies: every skill is earned with real work. Each course below shows the actual reports, assessments and slides I submitted. Click a page to open it.</p></div>
-    </header>
-    <div class="mt-8 grid md:grid-cols-[minmax(0,1fr)_auto] gap-4 items-start">
-      <div class="flex flex-col gap-4 min-w-0">
-        <label class="search">
-          <span class="sr-only" data-i18n="search.label">Search</span>
-          <i data-lucide="search" class="w-4 h-4"></i>
-          <input id="cmklSearch" type="search" autocomplete="off" data-i18n-placeholder="cmkl.search" placeholder="Search courses, codes, skills, documents…">
-        </label>
-        <div id="cmklTabs" class="scroll-x flex gap-2 pb-1" role="group" aria-label="Subject areas"></div>
-      </div>
-      <div class="hidden md:flex gap-2">
-        <img src="images/IMG_5127.JPG" loading="lazy" alt="Wearing an AICE shirt by the koi pond" class="h-24 w-20 object-cover rounded-xl">
-        <img src="images/IMG_5133.JPG" loading="lazy" alt="Dressed formally outside a campus building" class="h-24 w-20 object-cover rounded-xl">
-        <img src="images/IMG_5132.JPG" loading="lazy" alt="Suit and tie on a rainy morning" class="h-24 w-20 object-cover rounded-xl">
-      </div>
-    </div>
-    <div id="cmklGroups" class="mt-8 space-y-12"></div>
-    <p id="cmklEmpty" class="hidden mt-10 text-center text-muted" data-i18n="empty">Nothing matches that search yet.</p>
-  </div>
-</section>
-
-<!-- ============ 04 CERTIFICATES & HONOURS ============ -->
-<section id="certificates" class="section section-tint">
-  <div class="max-w-6xl mx-auto px-5">
-    <header class="section-head">
-      <span class="section-num">04</span>
-      <div><h2 class="section-title" data-i18n="cert.title">Certificates, Honours &amp; Talks</h2>
-      <p class="section-sub" data-i18n="cert.subtitle">The originals: click any certificate to open the full document.</p></div>
-    </header>
-    <h3 class="sub-title"><i data-lucide="award" class="w-[18px] h-[18px]"></i><span data-i18n="cert.certs">Certificates</span></h3>
-    <div id="certGrid" class="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-    <div class="mt-14 grid lg:grid-cols-2 gap-10">
+<!-- =========================================================
+     5. CMKL COMPETENCIES
+     ========================================================= -->
+<section id="competencies" class="border-t border-line bg-gradient-to-b from-white to-card/60">
+  <div class="max-w-5xl mx-auto px-5 py-16">
+    <p class="section-num">03</p>
+    <div class="grid md:grid-cols-[1fr_260px] gap-8 items-end">
       <div>
-        <h3 class="sub-title"><i data-lucide="trophy" class="w-[18px] h-[18px]"></i><span data-i18n="cert.honours">Honours &amp; Titles</span></h3>
-        <ul id="honourList" class="mt-4 space-y-3"></ul>
+        <h2 class="section-title" data-i18n="comp.title">CMKL Competencies &amp; Evidence-Based Mastery</h2>
+        <p class="mt-2 text-muted max-w-2xl" data-i18n="comp.subtitle">CMKL University teaches through competencies: each skill is earned by showing real work. Every card below names the project that proves it and links to the repository behind it.</p>
       </div>
-      <div>
-        <h3 class="sub-title"><i data-lucide="mic" class="w-[18px] h-[18px]"></i><span data-i18n="cert.talks">Talks, Pitches &amp; Presentations</span></h3>
-        <ul id="talkList" class="mt-4 divide-y divide-line/80"></ul>
+      <div class="hidden md:grid grid-cols-2 gap-2">
+        <img src="images/IMG_5127.JPG" loading="lazy" alt="Wearing an AICE shirt by the koi pond" class="h-36 w-full object-cover rounded-xl">
+        <img src="images/IMG_5133.JPG" loading="lazy" alt="Dressed formally outside a campus building" class="h-36 w-full object-cover rounded-xl">
       </div>
+    </div>
+
+    <div class="mt-8 flex flex-col gap-4">
+      <label class="relative block">
+        <span class="sr-only" data-i18n="search.label">Search</span>
+        <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+        <input id="compSearch" type="search" autocomplete="off"
+               class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-line bg-white text-[15px] placeholder:text-slate-400 focus:border-accent outline-none"
+               data-i18n-placeholder="comp.search" placeholder="Search competencies, course codes, skills…">
+      </label>
+      <div id="compTabs" class="scroll-x flex gap-2 pb-1" role="group" aria-label="Competency categories"></div>
+      <p id="compCount" class="text-[13px] font-mono text-muted" aria-live="polite"></p>
+    </div>
+
+    <div id="compGrid" class="mt-6 grid md:grid-cols-2 gap-5"></div>
+    <p id="compEmpty" class="hidden mt-10 text-center text-muted" data-i18n="empty">Nothing matches that search yet.</p>
+    <div class="mt-8 flex justify-center gap-3" id="compMoreWrap">
+      <button type="button" id="compMore" class="px-5 py-2 rounded-lg border border-line text-[14px] bg-white hover:border-accent hover:text-accent" data-i18n="loadMore">Load more</button>
+      <button type="button" id="compAll" class="px-5 py-2 rounded-lg text-[14px] text-muted hover:text-accent" data-i18n="showAll">Show all</button>
     </div>
   </div>
 </section>
 
-<!-- ============ 05 ATHLETICS & LIFE ============ -->
-<section id="life" class="section">
-  <div class="max-w-6xl mx-auto px-5">
-    <header class="section-head">
-      <span class="section-num">05</span>
-      <div><h2 class="section-title" data-i18n="ath.title">Beyond the Lab: Athletics, Media &amp; Life</h2>
-      <p class="section-sub" data-i18n="ath.subtitle">Before neurons and code, there was the tennis court.</p></div>
-    </header>
+<!-- =========================================================
+     6. ATHLETICS, MEDIA & HOBBIES
+     ========================================================= -->
+<section id="athletics" class="border-t border-line">
+  <div class="max-w-5xl mx-auto px-5 py-16">
+    <p class="section-num">04</p>
+    <h2 class="section-title" data-i18n="ath.title">Beyond the Lab: Athletics, Media &amp; Life</h2>
+    <p class="mt-2 text-muted max-w-2xl" data-i18n="ath.subtitle">Before neurons and code, there was the tennis court.</p>
+
+    <!-- Tennis story -->
     <div class="mt-10 grid md:grid-cols-[1.1fr_1fr] gap-8 items-start">
-      <div class="grid grid-cols-3 grid-rows-2 gap-2 h-[360px]">
-        <img src="images/IMG_5134.JPG" loading="lazy" alt="Hitting a forehand during a junior tournament" class="col-span-2 row-span-2 w-full h-full object-cover rounded-2xl">
-        <img src="images/IMG_5131.JPG" loading="lazy" alt="Preparing a two-handed backhand" class="w-full h-full object-cover rounded-2xl">
-        <img src="images/IMG_5135.JPG" loading="lazy" alt="Standing on a hard court after a match" class="w-full h-full object-cover object-top rounded-2xl">
+      <div class="grid grid-cols-3 grid-rows-2 gap-2 h-[340px]">
+        <img src="images/IMG_5134.JPG" loading="lazy" alt="Hitting a forehand during a junior tournament" class="col-span-2 row-span-2 w-full h-full object-cover rounded-xl">
+        <img src="images/IMG_5131.JPG" loading="lazy" alt="Preparing a two-handed backhand" class="w-full h-full object-cover rounded-xl">
+        <img src="images/IMG_5135.JPG" loading="lazy" alt="Standing on a hard court after a match" class="w-full h-full object-cover object-top rounded-xl">
       </div>
       <div>
-        <p class="badge-accent"><i data-lucide="trophy" class="w-3.5 h-3.5"></i><span data-i18n="ath.badge">Former Thailand National Junior Tennis Player</span></p>
-        <h3 class="mt-4 text-xl font-semibold" data-i18n="ath.storyTitle">A competitor's heart</h3>
+        <p class="inline-flex items-center gap-2 text-[13px] font-mono text-accent bg-accent-soft px-2.5 py-1 rounded-md">
+          <i data-lucide="trophy" class="w-3.5 h-3.5"></i><span data-i18n="ath.badge">Former Thailand National Junior Tennis Player</span>
+        </p>
+        <h3 class="mt-4 card-heading text-[22px]" data-i18n="ath.storyTitle">A competitor's heart</h3>
         <div id="tennisStory" class="mt-3 space-y-3 text-[15px] text-ink/90 leading-relaxed"></div>
         <ul id="achievements" class="mt-5 space-y-3"></ul>
       </div>
     </div>
 
-    <h3 class="sub-title mt-16"><i data-lucide="newspaper" class="w-[18px] h-[18px]"></i><span data-i18n="ath.media">Media &amp; Press Features</span></h3>
+    <!-- Media -->
+    <h3 class="sub-title mt-16"><i data-lucide="newspaper" class="w-5 h-5 text-accent"></i><span data-i18n="ath.media">Media &amp; Press Features</span></h3>
     <div id="mediaGrid" class="mt-5 grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
 
-    <h3 class="sub-title mt-16"><i data-lucide="sparkles" class="w-[18px] h-[18px]"></i><span data-i18n="ath.hobbies">Things I Love Doing</span></h3>
+    <!-- Hobbies -->
+    <h3 class="sub-title mt-16"><i data-lucide="sparkles" class="w-5 h-5 text-accent"></i><span data-i18n="ath.hobbies">Things I Love Doing</span></h3>
     <div id="hobbyGrid" class="mt-5 grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
 
+    <!-- Gallery -->
     <div class="mt-16 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
-      <h3 class="sub-title"><i data-lucide="camera" class="w-[18px] h-[18px]"></i><span data-i18n="ath.gallery">Photo Gallery</span></h3>
+      <h3 class="sub-title"><i data-lucide="camera" class="w-5 h-5 text-accent"></i><span data-i18n="ath.gallery">Photo Gallery</span></h3>
       <div id="galleryTabs" class="scroll-x flex gap-2" role="group" aria-label="Gallery categories"></div>
     </div>
     <div id="galleryGrid" class="mt-5 columns-2 md:columns-3 lg:columns-4 gap-3 [&>*]:mb-3"></div>
   </div>
 </section>
 
-<!-- ============ 06 CV ============ -->
-<section id="cv" class="section section-tint">
-  <div class="max-w-6xl mx-auto px-5">
-    <header class="section-head">
-      <span class="section-num">06</span>
-      <div class="flex-1 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
-        <div><h2 class="section-title" data-i18n="cv.title">CV / Resume</h2>
-        <p class="section-sub" data-i18n="cv.subtitle">The short version.</p></div>
-        <!-- Hidden until PORTFOLIO_DATA.profile.cvUrl is set in js/app.js -->
-        <a id="cvDownload" href="#cv" target="_blank" rel="noopener noreferrer" class="hidden btn-primary self-start sm:self-auto">
-          <i data-lucide="download" class="w-4 h-4"></i><span data-i18n="cv.download">Download CV (PDF)</span>
-        </a>
-      </div>
-    </header>
-    <div class="mt-10 grid md:grid-cols-2 gap-12">
+<!-- =========================================================
+     RECOGNITION, CERTIFICATES, TALKS & FILMS
+     ========================================================= -->
+<section id="recognition" class="border-t border-line">
+  <div class="max-w-5xl mx-auto px-5 py-16">
+    <p class="section-num">05</p>
+    <h2 class="section-title" data-i18n="rec.title">Recognition, Talks &amp; Films</h2>
+    <p class="mt-2 text-muted max-w-2xl" data-i18n="rec.subtitle">Honours, certificates, pitches, presentations and films: the full record, on and off the court.</p>
+    <div id="recGroups" class="mt-10 grid md:grid-cols-2 gap-x-12 gap-y-12"></div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CV
+     ========================================================= -->
+<section id="cv" class="border-t border-line">
+  <div class="max-w-5xl mx-auto px-5 py-16">
+    <p class="section-num">06</p>
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
       <div>
-        <h3 class="panel-title mb-5" data-i18n="cv.experience">Journey</h3>
+        <h2 class="section-title" data-i18n="cv.title">CV / Resume</h2>
+        <p class="mt-2 text-muted" data-i18n="cv.subtitle">The short version. The full CV is a click away.</p>
+      </div>
+      <!-- Hidden until PORTFOLIO_DATA.profile.cvUrl is set in js/app.js -->
+      <a id="cvDownload" href="#cv" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-accent text-white text-[14px] font-medium hover:bg-accent-dark self-start sm:self-auto">
+        <i data-lucide="download" class="w-4 h-4"></i><span data-i18n="cv.download">Download CV (PDF)</span>
+      </a>
+    </div>
+    <div class="mt-10 grid md:grid-cols-[1fr_1fr] gap-12">
+      <div>
+        <h3 class="section-label mb-5" data-i18n="cv.experience">Journey</h3>
         <ol id="timeline" class="relative border-l border-line ml-2 space-y-8"></ol>
       </div>
       <div>
-        <h3 class="panel-title mb-5" data-i18n="cv.education">Education</h3>
+        <h3 class="section-label mb-5" data-i18n="cv.education">Education</h3>
         <div id="education"></div>
       </div>
     </div>
@@ -281,23 +330,21 @@
 
 </main>
 
-<!-- ============ FOOTER ============ -->
-<footer class="footer">
-  <div class="max-w-6xl mx-auto px-5 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-[13px]">
-    <div class="flex items-center gap-2.5">
-      <span class="w-7 h-7 rounded-md bg-white/10 text-white grid place-items-center text-[11px] font-bold">PP</span>
-      <p>© 2026 <span data-i18n="name">Pangya Pholphirul</span></p>
-    </div>
-    <p class="font-mono text-white/60" data-i18n="updated">Last updated: December 2026</p>
-    <a href="#about" class="inline-flex items-center gap-1 text-white/80 hover:text-white"><span data-i18n="backTop">Back to top</span><i data-lucide="arrow-up" class="w-3.5 h-3.5"></i></a>
+<!-- =========================================================
+     7. FOOTER
+     ========================================================= -->
+<footer class="border-t border-line">
+  <div class="max-w-5xl mx-auto px-5 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-[13px] text-muted">
+    <p>© 2026 <span data-i18n="name">Pangya Pholphirul</span></p>
+    <p class="font-mono" data-i18n="updated">Last updated: December 2026</p>
   </div>
 </footer>
 
 <!-- Detail modal -->
 <div id="modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal-backdrop absolute inset-0" data-close></div>
-  <div class="modal-card relative max-w-3xl mx-4 sm:mx-auto mt-[5vh] mb-[5vh] max-h-[90vh] overflow-y-auto bg-white rounded-2xl shadow-2xl">
-    <button type="button" class="absolute right-3 top-3 p-2 rounded-lg bg-white/90 hover:bg-card z-10" data-close aria-label="Close">
+  <div class="relative max-w-2xl mt-[6vh] mb-[6vh] max-h-[88vh] overflow-y-auto bg-white rounded-2xl shadow-2xl mx-4 sm:mx-auto">
+    <button type="button" class="absolute right-3 top-3 p-2 rounded-lg hover:bg-card z-10" data-close aria-label="Close">
       <i data-lucide="x" class="w-5 h-5"></i>
     </button>
     <div id="modalBody"></div>
@@ -305,7 +352,7 @@
 </div>
 
 <!-- Lightbox -->
-<div id="lightbox" class="fixed inset-0 z-50 hidden bg-slate-950/92" role="dialog" aria-modal="true" aria-label="Photo viewer">
+<div id="lightbox" class="fixed inset-0 z-50 hidden bg-slate-950/90" role="dialog" aria-modal="true" aria-label="Photo viewer">
   <button type="button" class="absolute right-4 top-4 p-2 text-white/80 hover:text-white" data-lb="close" aria-label="Close"><i data-lucide="x" class="w-7 h-7"></i></button>
   <button type="button" class="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 p-2 text-white/70 hover:text-white" data-lb="prev" aria-label="Previous"><i data-lucide="chevron-left" class="w-9 h-9"></i></button>
   <button type="button" class="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 p-2 text-white/70 hover:text-white" data-lb="next" aria-label="Next"><i data-lucide="chevron-right" class="w-9 h-9"></i></button>
@@ -314,5 +361,6 @@
     <figcaption id="lbCap" class="mt-4 text-white/85 text-[14px] text-center"></figcaption>
   </figure>
 </div>
+
 </body>
 </html>

@@ -1,0 +1,218 @@
+{
+ "chibi": [
+  {
+   "id": "01-home",
+   "anim": "files/media/chibi/01-home.webp",
+   "poster": "files/media/chibi/01-home.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 154
+  },
+  {
+   "id": "02-languages",
+   "anim": "files/media/chibi/02-languages.webp",
+   "poster": "files/media/chibi/02-languages.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 247
+  },
+  {
+   "id": "03-collection",
+   "anim": "files/media/chibi/03-collection.webp",
+   "poster": "files/media/chibi/03-collection.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 241
+  },
+  {
+   "id": "04-character-select",
+   "anim": "files/media/chibi/04-character-select.webp",
+   "poster": "files/media/chibi/04-character-select.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 131
+  },
+  {
+   "id": "05-versus-to-fight",
+   "anim": "files/media/chibi/05-versus-to-fight.webp",
+   "poster": "files/media/chibi/05-versus-to-fight.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 224
+  },
+  {
+   "id": "06-invite",
+   "anim": "files/media/chibi/06-invite.webp",
+   "poster": "files/media/chibi/06-invite.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 90
+  },
+  {
+   "id": "07-mountain-parry",
+   "anim": "files/media/chibi/07-mountain-parry.webp",
+   "poster": "files/media/chibi/07-mountain-parry.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 353
+  },
+  {
+   "id": "08-plain-smash",
+   "anim": "files/media/chibi/08-plain-smash.webp",
+   "poster": "files/media/chibi/08-plain-smash.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 312
+  },
+  {
+   "id": "09-volcano",
+   "anim": "files/media/chibi/09-volcano.webp",
+   "poster": "files/media/chibi/09-volcano.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 290
+  },
+  {
+   "id": "10-volcano-barrage",
+   "anim": "files/media/chibi/10-volcano-barrage.webp",
+   "poster": "files/media/chibi/10-volcano-barrage.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 318
+  },
+  {
+   "id": "11-fire-ring-ult",
+   "anim": "files/media/chibi/11-fire-ring-ult.webp",
+   "poster": "files/media/chibi/11-fire-ring-ult.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 354
+  },
+  {
+   "id": "12-bird-lair",
+   "anim": "files/media/chibi/12-bird-lair.webp",
+   "poster": "files/media/chibi/12-bird-lair.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 278
+  },
+  {
+   "id": "13-ocean",
+   "anim": "files/media/chibi/13-ocean.webp",
+   "poster": "files/media/chibi/13-ocean.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 281
+  },
+  {
+   "id": "14-neon-city",
+   "anim": "files/media/chibi/14-neon-city.webp",
+   "poster": "files/media/chibi/14-neon-city.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 156
+  },
+  {
+   "id": "15-battle-royale",
+   "anim": "files/media/chibi/15-battle-royale.webp",
+   "poster": "files/media/chibi/15-battle-royale.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 330
+  },
+  {
+   "id": "15b-battle-royale",
+   "anim": "files/media/chibi/15b-battle-royale.webp",
+   "poster": "files/media/chibi/15b-battle-royale.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 315
+  },
+  {
+   "id": "16-royale-launch",
+   "anim": "files/media/chibi/16-royale-launch.webp",
+   "poster": "files/media/chibi/16-royale-launch.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 352
+  },
+  {
+   "id": "16b-royale-launch",
+   "anim": "files/media/chibi/16b-royale-launch.webp",
+   "poster": "files/media/chibi/16b-royale-launch.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 335
+  },
+  {
+   "id": "17-thousand-arrows-ult",
+   "anim": "files/media/chibi/17-thousand-arrows-ult.webp",
+   "poster": "files/media/chibi/17-thousand-arrows-ult.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 444
+  },
+  {
+   "id": "17b-thousand-arrows-ult",
+   "anim": "files/media/chibi/17b-thousand-arrows-ult.webp",
+   "poster": "files/media/chibi/17b-thousand-arrows-ult.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 442
+  },
+  {
+   "id": "18-2v2-smash",
+   "anim": "files/media/chibi/18-2v2-smash.webp",
+   "poster": "files/media/chibi/18-2v2-smash.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 264
+  },
+  {
+   "id": "18b-2v2-smash",
+   "anim": "files/media/chibi/18b-2v2-smash.webp",
+   "poster": "files/media/chibi/18b-2v2-smash.jpg",
+   "w": 520,
+   "h": 292,
+   "kb": 266
+  }
+ ],
+ "svd": [
+  {
+   "id": "00_photo_is_numbers",
+   "src": "files/media/svd/00_photo_is_numbers.jpg",
+   "w": 1400,
+   "h": 558
+  },
+  {
+   "id": "01_svd_layers",
+   "src": "files/media/svd/01_svd_layers.jpg",
+   "w": 1400,
+   "h": 250
+  },
+  {
+   "id": "02_results_deer",
+   "src": "files/media/svd/02_results_deer.jpg",
+   "w": 1400,
+   "h": 256
+  },
+  {
+   "id": "02_results_leopard",
+   "src": "files/media/svd/02_results_leopard.jpg",
+   "w": 1400,
+   "h": 247
+  },
+  {
+   "id": "02_results_shark",
+   "src": "files/media/svd/02_results_shark.jpg",
+   "w": 1400,
+   "h": 249
+  },
+  {
+   "id": "03_quality_vs_storage",
+   "src": "files/media/svd/03_quality_vs_storage.jpg",
+   "w": 1398,
+   "h": 761
+  }
+ ]
+}
