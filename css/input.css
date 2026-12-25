@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { background: #FFFFFF; color: #1E293B; -webkit-font-smoothing: antialiased; }
+  html[lang="th"] body { font-family: 'Noto Sans Thai', 'Inter', system-ui, sans-serif; line-height: 1.75; }
+  html[lang="th"] h1, html[lang="th"] h2, html[lang="th"] h3 { font-family: 'Prompt', 'Noto Sans Thai', sans-serif; font-weight: 600; }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; color: #0F4C81; text-transform: uppercase; }
+  .link-u { background-image: linear-gradient(#0F4C81, #0F4C81); background-size: 0 1px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .2s; }
+  .link-u:hover { background-size: 100% 1px; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; padding: 2px 8px; border-radius: 6px; background: #F1F5F9; color: #475569; white-space: nowrap; }
+  .tab { font-size: 13.5px; padding: 6px 14px; border-radius: 999px; border: 1px solid #E2E8F0; color: #64748B; background: #fff; transition: all .15s; white-space: nowrap; }
+  .tab:hover { border-color: #0F4C81; color: #0F4C81; }
+  .tab[aria-pressed="true"] { background: #0F4C81; border-color: #0F4C81; color: #fff; }
+  .btn-outline { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-family: 'JetBrains Mono', monospace; padding: 3px 10px; border: 1px solid #CBD5E1; border-radius: 6px; color: #334155; background: #fff; transition: all .15s; }
+  .btn-outline:hover { border-color: #0F4C81; color: #0F4C81; }
+  .btn-outline[aria-expanded="true"] { background: #0F4C81; color: #fff; border-color: #0F4C81; }
+  .btn-pending { border-style: dashed; color: #94A3B8; }
+  .card { background: #F8FAFC; border: 1px solid #EEF2F6; border-radius: 14px; transition: border-color .15s, box-shadow .15s, transform .15s; }
+  .card-click { cursor: pointer; }
+  .card-click:hover { border-color: #C9D8E8; box-shadow: 0 6px 24px -12px rgba(15, 76, 129, .25); transform: translateY(-1px); }
+  .card-click:focus-visible, button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #0F4C81; outline-offset: 2px; }
+  .drawer { display: none; }
+  .drawer.open { display: block; animation: fade .2s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
+  .modal-backdrop { background: rgba(15, 23, 42, .45); backdrop-filter: blur(3px); }
+  .no-scroll { overflow: hidden; }
+  .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .scroll-x { overflow-x: auto; scrollbar-width: none; }
+  .scroll-x::-webkit-scrollbar { display: none; }
+  .gallery-item img { transition: transform .4s ease; }
+  .gallery-item:hover img { transform: scale(1.04); }
+  pre.bib { font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; }
+  .neural-bg { position: absolute; pointer-events: none; opacity: 0.06; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+}
