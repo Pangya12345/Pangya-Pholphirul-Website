@@ -745,10 +745,33 @@ const BRAND = {
   scholar: '<svg viewBox="0 0 24 24" class="w-[18px] h-[18px]" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14Zm0-24L0 9.5l4.84 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.16 4.44L24 9.5 12 0Z"/></svg>'
 };
 
+/* ---------- sci-fi cover theme (shared by every generated cover) ---------- */
+const NEON = { "#0F4C81": "#38BDF8", "#94B8D9": "#A78BFA", "#5B8DB8": "#818CF8", "#F59E0B": "#F472B6", "#10B981": "#34D399",
+  "#fff": "#0B1E3A", "#64748B": "#3B5A85", "#94A3B8": "#5B7BA6", "#1E293B": "#020617", "#94B8D9\"": "#A78BFA\"" };
+const neon = s => s.replace(/#(?:0F4C81|94B8D9|5B8DB8|F59E0B|10B981|fff|64748B|94A3B8|1E293B)\b/g, m => NEON[m] || m);
+let sceneN = 0;
+function scene(W, H) {
+  const id = "sf" + (++sceneN), hz = Math.round(H * 0.62);
+  let stars = ""; for (let i = 0; i < 26; i++) { const x = (i * 97 + 13) % W, y = (i * 53 + 7) % hz, r = i % 5 ? 0.7 : 1.3;
+    stars += `<circle cx="${x}" cy="${y}" r="${r}" fill="#E0F2FE" opacity="${(0.25 + (i % 4) * 0.15).toFixed(2)}"/>`; }
+  let grid = ""; for (let i = -8; i <= 8; i++) grid += `<line x1="${W / 2 + i * W * 0.06}" y1="${hz}" x2="${W / 2 + i * W * 0.32}" y2="${H}"/>`;
+  [0.08, 0.2, 0.38, 0.62, 1].forEach(f => { const y = hz + (H - hz) * f; grid += `<line x1="0" y1="${y.toFixed(1)}" x2="${W}" y2="${y.toFixed(1)}"/>`; });
+  const c = Math.min(W, H) * 0.09, m = 7;
+  const hud = `<g stroke="#67E8F9" stroke-width="1.6" fill="none" opacity=".85"><path d="M${m} ${m + c}V${m}H${m + c}"/><path d="M${W - m - c} ${m}H${W - m}V${m + c}"/><path d="M${m} ${H - m - c}V${H - m}H${m + c}"/><path d="M${W - m - c} ${H - m}H${W - m}V${H - m - c}"/></g>`;
+  return { id, filter: `url(#${id}-glow)`,
+    back: `<defs><radialGradient id="${id}-bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#12306B"/><stop offset=".55" stop-color="#071433"/><stop offset="1" stop-color="#020617"/></radialGradient>
+      <linearGradient id="${id}-fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset="1" stop-color="#22D3EE" stop-opacity=".45"/></linearGradient>
+      <filter id="${id}-glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <rect width="${W}" height="${H}" fill="url(#${id}-bg)"/>${stars}
+      <ellipse cx="${W / 2}" cy="${hz}" rx="${W * 0.45}" ry="${H * 0.12}" fill="#38BDF8" opacity=".10"/>
+      <g stroke="url(#${id}-fl)" stroke-width="1">${grid}</g><line x1="0" y1="${hz}" x2="${W}" y2="${hz}" stroke="#67E8F9" stroke-width="1" opacity=".5"/>`,
+    front: hud };
+}
+
 /* ---------- generated SVG thumbnails ---------- */
 function motifSVG(kind, w = 320, h = 200) {
   const N = "#0F4C81", S = "#94B8D9";
-  const wrap = inner => `<svg viewBox="0 0 320 200" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="#EEF4FA"/>${inner}</svg>`;
+  const wrap = inner => { const sc = scene(320, 200); return `<svg viewBox="0 0 320 200" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sc.back}<g filter="${sc.filter}">${neon(inner)}</g>${sc.front}</svg>`; };
   const net = (pts, edges) => edges.map(([a, b]) => `<line x1="${pts[a][0]}" y1="${pts[a][1]}" x2="${pts[b][0]}" y2="${pts[b][1]}" stroke="${S}" stroke-width="1.4"/>`).join("") + pts.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${i % 3 ? 4 : 6}" fill="${N}"/>`).join("");
   switch (kind) {
     case "brain": return wrap(`<path d="M80 110c-10-30 10-62 42-70 18-16 52-18 72-6 28-4 52 14 56 40 14 16 8 44-12 52-6 22-32 30-50 22-14 12-40 12-54 0-24 6-48-10-54-38Z" fill="none" stroke="${N}" stroke-width="2"/>` + net([[110,90],[150,70],[190,85],[220,110],[180,130],[140,125],[165,100]], [[0,1],[1,2],[2,3],[3,4],[4,5],[5,0],[6,0],[6,2],[6,4],[1,6]]) + `<circle cx="165" cy="100" r="12" fill="none" stroke="#F59E0B" stroke-width="2"/>`);
@@ -810,7 +833,7 @@ const STATUS_STYLE = {
 };
 const statusBadge = s => `<span class="inline-flex items-center text-[11.5px] font-mono px-2 py-0.5 rounded-md ring-1 ${STATUS_STYLE[s] || STATUS_STYLE.report}">${esc(t("status." + s))}</span>`;
 const thumb = (src, motif, cls) => src
-  ? `<img src="${U(src)}" loading="lazy" alt="" class="${cls} object-cover">`
+  ? `<div class="${cls} scifi"><img src="${U(src)}" loading="lazy" alt="" class="w-full h-full object-cover"></div>`
   : `<div class="${cls} overflow-hidden">${motifSVG(motif)}</div>`;
 
 function renderResearch() {
@@ -970,7 +993,8 @@ function courseArt(kind, hue) {
     venture: `<path d="M200 18 C230 40 236 76 226 104 L174 104 C164 76 170 40 200 18 Z" fill="${N}"/><circle cx="200" cy="58" r="9" fill="#fff"/><path d="M174 92 L156 112 L176 108 Z M226 92 L244 112 L224 108 Z" fill="${S2}"/><path d="M188 108 Q200 132 212 108" fill="#F59E0B"/>`,
     a11y: `<circle cx="200" cy="30" r="10" fill="${N}"/><path d="M160 50 L240 50 M200 50 L200 85 L182 120 M200 85 L218 120" stroke="${N}" stroke-width="7" stroke-linecap="round" fill="none"/><text x="270" y="128" font-family="monospace" font-size="12" fill="${N}">WCAG 2.2</text>`
   };
-  return `<svg viewBox="0 0 400 140" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${bg}${art[kind] || art.brain}</svg>`;
+  const sc = scene(400, 140);
+  return `<svg viewBox="0 0 400 140" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sc.back}<g filter="${sc.filter}" transform="translate(30 10) scale(.85)">${neon(art[kind] || art.brain)}</g>${sc.front}</svg>`;
 }
 const COMP_COVER = {
   mat100: { art: "deriv" }, mat103: { art: "integral" }, mat104: { art: "opt" }, mat208: { art: "vectors" }, mat209: { art: "matrix" }, mat210: { art: "linear" },
@@ -981,7 +1005,7 @@ const COMP_COVER = {
 function compCover(c) {
   const k = COMP_COVER[c.id] || { art: "brain" };
   const src = k.img || (k.doc && DOCS[k.doc] ? DOCS[k.doc].thumb : "");
-  return `<div class="comp-cover">${src ? `<img src="${U(src)}" loading="lazy" alt="" class="w-full h-full object-cover">` : courseArt(k.art)}</div>`;
+  return `<div class="comp-cover${src ? " scifi" : ""}">${src ? `<img src="${U(src)}" loading="lazy" alt="" class="w-full h-full object-cover">` : courseArt(k.art)}</div>`;
 }
 
 /* ---------- competencies ---------- */
@@ -1161,7 +1185,7 @@ function openResearch(id) {
 function openProject(id) {
   const p = PORTFOLIO_DATA.projects.find(x => x.id === id); if (!p) return;
   openModal(modalShell({
-    media: p.image ? `<img src="${U(p.image)}" class="w-full h-full object-cover" alt="">` : motifSVG(p.motif),
+    media: p.image ? `<div class="scifi w-full h-full"><img src="${U(p.image)}" class="w-full h-full object-cover" alt=""></div>` : motifSVG(p.motif),
     kicker: `<span class="text-accent">${esc(t("cat." + p.cat))}</span><span>· ${esc(p.year)}</span>`,
     title: esc(L(p.title)), body: esc(L(p.summary)), list: L(p.details), tags: p.tags, docs: docsFor("projects", p.id), gallery: mediaFor("projects", p.id), repo: p.repo,
     actions: (p.repo ? repoButton(p.repo, t("viewGithub")) : `<span class="text-[12.5px] font-mono text-slate-400">${esc(t("noRepo"))}</span>`) +
