@@ -506,6 +506,27 @@ const DOC_META = {
   "code-phaser": ["Source code: Phaser game","ซอร์สโค้ด: เกม Phaser","code"],
   "code-chart-ends": ["Source code: Where the Chart Ends","ซอร์สโค้ด: Where the Chart Ends","code"],
   "code-chibi": ["Source code: core game systems","ซอร์สโค้ด: ระบบหลักของเกม","code"],
+  "chibi-movesets": ["Character movesets: all 5 fighters","ท่าต่อสู้ของตัวละครทั้ง 5","design"],
+  "chibi-stages": ["Stage design: all 5 stages","ออกแบบด่านทั้ง 5","design"],
+  "chibi-netcode": ["Netcode architecture & online play","สถาปัตยกรรมเน็ตโค้ดและการเล่นออนไลน์","design"],
+  "chibi-character-sheets": ["Character sheets: costumes & movesets","ชีตตัวละคร: ชุดและท่า","design"],
+  "chibi-stage-art": ["Stage art & map previews","อาร์ตฉากและภาพแผนที่","design"],
+  "chibi-qa-evidence": ["QA evidence: test screenshots","หลักฐาน QA: ภาพการทดสอบ","design"],
+  "chibi-qa-audits": ["QA audits: faces & smoothness","ตรวจคุณภาพ: ใบหน้าและความลื่นไหล","design"],
+  "chibi-art-reviews": ["Art direction reviews","รีวิวทิศทางงานอาร์ต","design"],
+  "chibi-web-docs": ["Web build, onboarding & localization","เว็บบิลด์ การเริ่มใช้งาน และการแปลภาษา","design"],
+  "code-chibi-full-1": ["Source code: remaining game code (1/9)","ซอร์สโค้ด: โค้ดเกมส่วนที่เหลือ (1/9)","code"],
+  "code-chibi-full-2": ["Source code: remaining game code (2/9)","ซอร์สโค้ด: โค้ดเกมส่วนที่เหลือ (2/9)","code"],
+  "code-chibi-full-3": ["Source code: remaining game code (3/9)","ซอร์สโค้ด: โค้ดเกมส่วนที่เหลือ (3/9)","code"],
+  "code-chibi-full-4": ["Source code: remaining game code (4/9)","ซอร์สโค้ด: โค้ดเกมส่วนที่เหลือ (4/9)","code"],
+  "code-chibi-full-5": ["Source code: remaining game code (5/9)","ซอร์สโค้ด: โค้ดเกมส่วนที่เหลือ (5/9)","code"],
+  "code-chibi-full-6": ["Source code: remaining game code (6/9)","ซอร์สโค้ด: โค้ดเกมส่วนที่เหลือ (6/9)","code"],
+  "code-chibi-full-7": ["Source code: remaining game code (7/9)","ซอร์สโค้ด: โค้ดเกมส่วนที่เหลือ (7/9)","code"],
+  "code-chibi-full-8": ["Source code: remaining game code (8/9)","ซอร์สโค้ด: โค้ดเกมส่วนที่เหลือ (8/9)","code"],
+  "code-chibi-full-9": ["Source code: remaining game code (9/9)","ซอร์สโค้ด: โค้ดเกมส่วนที่เหลือ (9/9)","code"],
+  "code-chibi-tools": ["Source code: art, audio & build tools","ซอร์สโค้ด: เครื่องมืออาร์ต เสียง และบิลด์","code"],
+  "code-weapon-brawl": ["Source code: Weapon Brawl prototype","ซอร์สโค้ด: ต้นแบบ Weapon Brawl","code"],
+  "code-furious-extra": ["Source code: editor tools, tracker & languages","ซอร์สโค้ด: เครื่องมือเอดิเตอร์ ระบบติดตามมือ และภาษา","code"],
   "chibi-map-sheet": ["Map design sheet: 5 stages","ชีตออกแบบฉาก: 5 ด่าน","design"],
   "chibi-gdd-knockback": ["Game design: damage & knockback","ออกแบบเกม: ดาเมจและการกระเด็น","design"],
   "chibi-adr-1": ["Architecture decision: stocks","การตัดสินใจเชิงสถาปัตยกรรม: สต็อก","design"],
@@ -578,7 +599,7 @@ const DOC_META = {
   "chart-ends-slides": ["Where the Chart Ends presentation", "สไลด์ Where the Chart Ends", "slides"]
 };
 
-const DOC_LINKS_EXTRA = {"projects":{"brain-sim":["code-brain-sim"],"neuroecon":["code-neuroecon"],"kmeans":["nb-kmeans"],"svd":["nb-svd"],"sec101":["nb-sec101"],"chibi-clash":["chibi-map-sheet","chibi-gdd-knockback","chibi-adr-1","chibi-adr-2","chibi-net-summary","chibi-skill-flow","chibi-sfx-spec","chibi-sfx-events","chibi-localization","chibi-perf-audit","chibi-web-loading","code-chibi"],"cs50p":["code-cs50p"],"udemy100":["code-udemy100"],"coding-practice":["code-c"],"door-house":["code-door-house"],"furious-fuel":["code-furious-fuel"],"haggle":["code-haggle"],"phaser-falling":["code-phaser"],"chart-ends":["code-chart-ends"]},"research":{"brain-sim":["code-brain-sim"],"neuroecon":["code-neuroecon"]},"competencies":{"sec101":["nb-sec101"],"aic201":["nb-kmeans"],"mat209":["nb-svd"],"urd":["chibi-map-sheet","chibi-gdd-knockback","chibi-adr-1","chibi-adr-2","chibi-net-summary","chibi-skill-flow","chibi-sfx-spec","chibi-sfx-events","chibi-localization","chibi-perf-audit","chibi-web-loading","code-chibi"],"gamejam":["code-chart-ends"]}};
+const DOC_LINKS_EXTRA = {"projects":{"brain-sim":["code-brain-sim"],"neuroecon":["code-neuroecon"],"kmeans":["nb-kmeans"],"svd":["nb-svd"],"sec101":["nb-sec101"],"chibi-clash":["chibi-map-sheet","chibi-movesets","chibi-stages","chibi-character-sheets","chibi-stage-art","chibi-netcode","chibi-qa-evidence","chibi-qa-audits","chibi-art-reviews","chibi-web-docs","chibi-gdd-knockback","chibi-adr-1","chibi-adr-2","chibi-net-summary","chibi-skill-flow","chibi-sfx-spec","chibi-sfx-events","chibi-localization","chibi-perf-audit","chibi-web-loading","code-chibi","code-chibi-full-1","code-chibi-full-2","code-chibi-full-3","code-chibi-full-4","code-chibi-full-5","code-chibi-full-6","code-chibi-full-7","code-chibi-full-8","code-chibi-full-9","code-chibi-tools","code-weapon-brawl"],"cs50p":["code-cs50p"],"udemy100":["code-udemy100"],"coding-practice":["code-c"],"door-house":["code-door-house"],"furious-fuel":["code-furious-fuel","code-furious-extra"],"haggle":["code-haggle"],"phaser-falling":["code-phaser"],"chart-ends":["code-chart-ends"]},"research":{"brain-sim":["code-brain-sim"],"neuroecon":["code-neuroecon"]},"competencies":{"sec101":["nb-sec101"],"aic201":["nb-kmeans"],"mat209":["nb-svd"],"urd":["chibi-map-sheet","chibi-movesets","chibi-stages","chibi-character-sheets","chibi-stage-art","chibi-netcode","chibi-qa-evidence","chibi-qa-audits","chibi-art-reviews","chibi-web-docs","chibi-gdd-knockback","chibi-adr-1","chibi-adr-2","chibi-net-summary","chibi-skill-flow","chibi-sfx-spec","chibi-sfx-events","chibi-localization","chibi-perf-audit","chibi-web-loading","code-chibi","code-chibi-full-1","code-chibi-full-2","code-chibi-full-3","code-chibi-full-4","code-chibi-full-5","code-chibi-full-6","code-chibi-full-7","code-chibi-full-8","code-chibi-full-9","code-chibi-tools","code-weapon-brawl"],"gamejam":["code-chart-ends"]}};
 const DOC_LINKS = {
   research: { "eigenface": ["eigenface-report", "eigenface-slides"] },
   projects: {
@@ -651,7 +672,7 @@ const I18N = {
     "comp.search": "Search competencies, course codes, skills…",
     "ccat.y1s1": "CMKL AICE · Academic Year 1 · Semester 1", "ccat.urd": "URD CMKL · Studio Project", "ccat.camp": "CMKL Camps & Workshops", "ccat.math": "Mathematics & Modeling", "ccat.ai": "AI & Data", "ccat.comm": "Communication", "ccat.venture": "Entrepreneurship", "ccat.hcd": "Human-Centered Design", "ccat.studio": "Studio Projects", "ccat.camp": "Camps & Workshops",
     "comp.proof": "Proof of mastery", "ghRepo": "GitHub Repo",
-    "theWork": "The actual work", "ghCode": "View this code on GitHub", "media.gameplay": "Gameplay clips", "media.tap": "Tap a clip to play it.", "media.figures": "Results & figures", "docsN": "{n} documents", "docs1": "1 document", "viewAllDocs": "View all {n} documents", "viewAll": "View all", "openPdf": "Open PDF", "pages": "{n} pages", "page1": "1 page", "noDocs": "Documents coming soon",
+    "theWork": "The actual work", "ghCode": "View this code on GitHub", "media.gameplay": "Gameplay clips", "media.tap": "Tap a clip to play it.", "media.figures": "Results & figures", "media.videos": "Videos", "docsN": "{n} documents", "docs1": "1 document", "viewAllDocs": "View all {n} documents", "viewAll": "View all", "openPdf": "Open PDF", "pages": "{n} pages", "page1": "1 page", "noDocs": "Documents coming soon",
     "type.report": "Report", "type.slides": "Slides", "type.assessment": "Assessment", "type.homework": "Homework", "type.essay": "Essay", "type.exercise": "Exercise", "type.sheet": "Sheet", "type.design": "Design", "type.poster": "Poster", "type.certificate": "Certificate", "type.code": "Code", "type.notebook": "Notebook", "dgroup.work": "Reports, slides & assessments", "dgroup.design": "Design & engineering docs", "dgroup.code": "Code & notebooks",
     "ath.title": "Beyond the Lab: Athletics, Media & Life", "ath.subtitle": "Before neurons and code, there was the tennis court.",
     "ath.badge": "Former Thailand National Junior Tennis Player", "ath.storyTitle": "A competitor's heart",
@@ -682,7 +703,7 @@ const I18N = {
     "comp.search": "ค้นหาสมรรถนะ รหัสวิชา หรือทักษะ…",
     "ccat.y1s1": "CMKL AICE · ปี 1 · ภาคการศึกษาที่ 1", "ccat.urd": "URD CMKL · โปรเจกต์สตูดิโอ", "ccat.camp": "ค่ายและเวิร์กช็อปของ CMKL", "ccat.math": "คณิตศาสตร์และการสร้างแบบจำลอง", "ccat.ai": "AI และข้อมูล", "ccat.comm": "การสื่อสาร", "ccat.venture": "การเป็นผู้ประกอบการ", "ccat.hcd": "การออกแบบที่ยึดมนุษย์เป็นศูนย์กลาง", "ccat.studio": "โปรเจกต์สตูดิโอ", "ccat.camp": "ค่ายและเวิร์กช็อป",
     "comp.proof": "หลักฐานความเชี่ยวชาญ", "ghRepo": "GitHub Repo",
-    "theWork": "ผลงานจริง", "ghCode": "ดูโค้ดนี้บน GitHub", "media.gameplay": "คลิปการเล่นเกม", "media.tap": "แตะที่คลิปเพื่อเล่น", "media.figures": "ผลลัพธ์และภาพประกอบ", "docsN": "เอกสาร {n} ชิ้น", "docs1": "เอกสาร 1 ชิ้น", "viewAllDocs": "ดูเอกสารทั้งหมด {n} ชิ้น", "viewAll": "ดูทั้งหมด", "openPdf": "เปิด PDF", "pages": "{n} หน้า", "page1": "1 หน้า", "noDocs": "เอกสารจะเพิ่มเร็ว ๆ นี้",
+    "theWork": "ผลงานจริง", "ghCode": "ดูโค้ดนี้บน GitHub", "media.gameplay": "คลิปการเล่นเกม", "media.tap": "แตะที่คลิปเพื่อเล่น", "media.figures": "ผลลัพธ์และภาพประกอบ", "media.videos": "วิดีโอ", "docsN": "เอกสาร {n} ชิ้น", "docs1": "เอกสาร 1 ชิ้น", "viewAllDocs": "ดูเอกสารทั้งหมด {n} ชิ้น", "viewAll": "ดูทั้งหมด", "openPdf": "เปิด PDF", "pages": "{n} หน้า", "page1": "1 หน้า", "noDocs": "เอกสารจะเพิ่มเร็ว ๆ นี้",
     "type.report": "รายงาน", "type.slides": "สไลด์", "type.assessment": "งานประเมิน", "type.homework": "การบ้าน", "type.essay": "เรียงความ", "type.exercise": "แบบฝึก", "type.sheet": "ตาราง", "type.design": "งานออกแบบ", "type.poster": "โปสเตอร์", "type.certificate": "ใบประกาศ", "type.code": "โค้ด", "type.notebook": "โน้ตบุ๊ก", "dgroup.work": "รายงาน สไลด์ และงานประเมิน", "dgroup.design": "เอกสารออกแบบและวิศวกรรม", "dgroup.code": "โค้ดและโน้ตบุ๊ก",
     "ath.title": "นอกห้องแล็บ: กีฬา สื่อ และชีวิต", "ath.subtitle": "ก่อนจะมีนิวรอนและโค้ด ผมเติบโตมาบนคอร์ตเทนนิส",
     "ath.badge": "อดีตนักเทนนิสเยาวชนทีมชาติไทย", "ath.storyTitle": "หัวใจนักสู้",
@@ -921,6 +942,29 @@ const docGrid = (ids, cls = "grid-cols-3 sm:grid-cols-4") => ids.length ? `<div 
 // Searching also matches document titles
 const docWords = (kind, id) => ((DOC_LINKS[kind] || {})[id] || []).map(d => (DOC_META[d] || []).slice(0, 2).join(" ")).join(" ");
 
+/* ---------- videos (compressed copies of the originals in Documents) ---------- */
+const VIDEOS = {
+  "sec101-walkthrough": { en: "Assessment walkthrough", th: "อธิบายงานประเมิน", min: "11:21" },
+  "com104-first-pitch": { en: "First pitch: Chibi Clash", th: "พิตช์ครั้งแรก: Chibi Clash" },
+  "com104-impromptu-pitch": { en: "Impromptu pitch", th: "พิตช์แบบฉับพลัน", min: "1:20" },
+  "anim-anime": { en: "The Last Thing I Give You · Anime", th: "The Last Thing I Give You · อนิเมะ", min: "2:10" },
+  "anim-robby-hose": { en: "The Last Thing I Give You · Rubber hose", th: "The Last Thing I Give You · การ์ตูนยุคเก่า", min: "2:13" },
+  "anim-vintage": { en: "The Last Thing I Give You · Vintage", th: "The Last Thing I Give You · วินเทจ", min: "2:10" },
+  "cs50p-cityweather": { en: "CityWeather demo", th: "สาธิต CityWeather", min: "2:32" }
+};
+const VIDEO_LINKS = {
+  projects: { "sec101": ["sec101-walkthrough"], "chibi-clash": ["com104-first-pitch", "com104-impromptu-pitch"], "animation": ["anim-anime", "anim-robby-hose", "anim-vintage"], "cs50p": ["cs50p-cityweather"] },
+  competencies: { "sec101": ["sec101-walkthrough"], "com104": ["com104-first-pitch", "com104-impromptu-pitch"], "animation": ["anim-anime", "anim-robby-hose", "anim-vintage"] }
+};
+const videosFor = (kind, id) => (VIDEO_LINKS[kind] || {})[id] || [];
+function videoSection(ids) {
+  if (!ids || !ids.length) return "";
+  return `<h4 class="mt-6 section-label flex items-center gap-1.5"><i data-lucide="video" class="w-3.5 h-3.5"></i>${esc(t("media.videos"))} · ${ids.length}</h4>
+    <div class="mt-3 grid ${ids.length > 1 ? "sm:grid-cols-2" : ""} gap-3">${ids.map(v => `<figure class="m-0">
+      <video class="w-full rounded-lg border border-line bg-black aspect-video" controls preload="none" playsinline poster="${U("files/videos/" + v + ".jpg")}"><source src="${U("files/videos/" + v + ".mp4")}" type="video/mp4"></video>
+      <figcaption class="mt-1.5 text-[12.5px] text-muted">${esc(L(VIDEOS[v] || { en: v }))}${VIDEOS[v] && VIDEOS[v].min ? ` · <span class="font-mono">${VIDEOS[v].min}</span>` : ""}</figcaption></figure>`).join("")}</div>`;
+}
+
 /* ---------- media galleries (gameplay clips, figures) ---------- */
 const MEDIA_SET = (typeof MEDIA !== "undefined") ? MEDIA : {};
 const MEDIA_LINKS = { projects: { "chibi-clash": "chibi", "svd": "svd" }, competencies: { "urd": "chibi", "mat209": "svd", "hcd501": "hcd" } };
@@ -948,7 +992,7 @@ function renderProjects() {
   renderTabs($("#projectTabs"), PROJECT_CATS, S.cat, "cat.", counts);
   const list = searched.filter(p => S.cat === "all" || p.cat === S.cat);
   const visible = list.slice(0, S.shown);
-  visible.forEach(p => { const m = mediaFor("projects", p.id); if (!p.image && m) { const it = MEDIA_SET[m][m === "svd" ? 2 : 0]; p.image = it.poster || it.src; } });
+  visible.forEach(p => { const vv = videosFor("projects", p.id); if (!p.image && vv.length && p.id !== "sec101") p.image = "files/videos/" + vv[0] + ".jpg"; const m = mediaFor("projects", p.id); if (!p.image && m) { const it = MEDIA_SET[m][m === "svd" ? 2 : 0]; p.image = it.poster || it.src; } });
   $("#projectCount").textContent = t("count").replace("{n}", visible.length).replace("{t}", list.length);
   $("#projectEmpty").classList.toggle("hidden", list.length > 0);
   $("#projectMoreWrap").classList.toggle("hidden", visible.length >= list.length);
@@ -1033,9 +1077,9 @@ function renderComps() {
       return `<div class="flex items-start justify-between gap-3">
         <div class="min-w-0">
           <p class="text-[11.5px] font-mono text-accent">${esc(c.code)}${grouped ? "" : " · " + esc(t("ccat." + c.cat))}</p>
-          <h3 class="mt-1 font-semibold leading-snug">${esc(L(c.title))}</h3>
+          <h3 class="mt-1 font-semibold leading-snug"><button type="button" data-open-comp="${esc(c.id)}" class="text-left hover:text-accent transition">${esc(L(c.title))}</button></h3>
         </div>
-        <div class="shrink-0 flex gap-1.5">${mediaFor("competencies", c.id) ? `<button type="button" data-open-comp="${esc(c.id)}" class="inline-flex items-center gap-1 text-[11.5px] font-mono text-accent bg-accent-soft px-2 py-0.5 rounded-md hover:bg-accent hover:text-white transition"><i data-lucide="${mediaFor("competencies", c.id) === "chibi" ? "clapperboard" : "image"}" class="w-3 h-3"></i>${MEDIA_SET[mediaFor("competencies", c.id)].length}</button>` : ""}${ds.length ? `<span class="inline-flex items-center gap-1 text-[11.5px] font-mono text-accent bg-accent-soft px-2 py-0.5 rounded-md"><i data-lucide="file-text" class="w-3 h-3"></i>${ds.length}</span>` : ""}</div>
+        <div class="shrink-0 flex gap-1.5">${videosFor("competencies", c.id).length ? `<button type="button" data-open-comp="${esc(c.id)}" aria-label="${esc(t("media.videos"))}" class="inline-flex items-center gap-1 text-[11.5px] font-mono text-white bg-accent px-2 py-0.5 rounded-md hover:opacity-85 transition"><i data-lucide="play" class="w-3 h-3"></i>${videosFor("competencies", c.id).length}</button>` : ""}${mediaFor("competencies", c.id) ? `<button type="button" data-open-comp="${esc(c.id)}" class="inline-flex items-center gap-1 text-[11.5px] font-mono text-accent bg-accent-soft px-2 py-0.5 rounded-md hover:bg-accent hover:text-white transition"><i data-lucide="${mediaFor("competencies", c.id) === "chibi" ? "clapperboard" : "image"}" class="w-3 h-3"></i>${MEDIA_SET[mediaFor("competencies", c.id)].length}</button>` : ""}${ds.length ? `<span class="inline-flex items-center gap-1 text-[11.5px] font-mono text-accent bg-accent-soft px-2 py-0.5 rounded-md"><i data-lucide="file-text" class="w-3 h-3"></i>${ds.length}</span>` : ""}</div>
       </div>
       <p class="mt-2 text-[14px] text-muted leading-relaxed">${esc(L(c.evidence))}</p>
       ${ds.length ? `<div class="mt-4 grid grid-cols-4 gap-2.5">${show.map(docTile).join("")}
@@ -1154,7 +1198,7 @@ function closeModal() {
   document.body.classList.remove("no-scroll");
   if (lastFocus) lastFocus.focus();
 }
-function modalShell({ media, kicker, title, sub, body, list, tags, actions, docs, gallery, repo }) {
+function modalShell({ media, kicker, title, sub, body, list, tags, actions, docs, gallery, repo, vids }) {
   docs = docs || [];
   return `
     ${media ? `<div class="h-48 sm:h-56 border-b border-line overflow-hidden rounded-t-2xl">${media}</div>` : ""}
@@ -1164,6 +1208,7 @@ function modalShell({ media, kicker, title, sub, body, list, tags, actions, docs
       ${sub ? `<p class="mt-1 text-[14px] text-muted italic">${sub}</p>` : ""}
       ${body ? `<p class="mt-5 text-[15px] leading-relaxed text-ink/90">${body}</p>` : ""}
       ${docs.length ? `<h4 class="mt-6 section-label flex items-center gap-1.5"><i data-lucide="file-text" class="w-3.5 h-3.5"></i>${esc(t("theWork"))} · ${docs.length}</h4><div class="mt-1">${docGroups(docs, repo)}</div>` : ""}
+      ${videoSection(vids)}
       ${mediaSection(gallery)}
       ${list && list.length ? `<h4 class="mt-6 section-label">${esc(t("highlights"))}</h4><ul class="mt-2 space-y-2 text-[14.5px]">${list.map(x => `<li class="flex gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-accent mt-1 shrink-0"></i><span>${esc(x)}</span></li>`).join("")}</ul>` : ""}
       ${tags && tags.length ? `<h4 class="mt-6 section-label">${esc(t("stack"))}</h4><div class="mt-2 flex flex-wrap gap-1.5">${tags.map(x => `<span class="chip">${esc(x)}</span>`).join("")}</div>` : ""}
@@ -1187,7 +1232,7 @@ function openProject(id) {
   openModal(modalShell({
     media: p.image ? `<div class="scifi w-full h-full"><img src="${U(p.image)}" class="w-full h-full object-cover" alt=""></div>` : motifSVG(p.motif),
     kicker: `<span class="text-accent">${esc(t("cat." + p.cat))}</span><span>· ${esc(p.year)}</span>`,
-    title: esc(L(p.title)), body: esc(L(p.summary)), list: L(p.details), tags: p.tags, docs: docsFor("projects", p.id), gallery: mediaFor("projects", p.id), repo: p.repo,
+    title: esc(L(p.title)), body: esc(L(p.summary)), list: L(p.details), tags: p.tags, docs: docsFor("projects", p.id), gallery: mediaFor("projects", p.id), vids: videosFor("projects", p.id), repo: p.repo,
     actions: (p.repo ? repoButton(p.repo, t("viewGithub")) : `<span class="text-[12.5px] font-mono text-slate-400">${esc(t("noRepo"))}</span>`) +
       (p.demo ? `<a href="${U(p.demo)}" target="_blank" rel="noopener noreferrer" class="btn-outline"><i data-lucide="external-link" class="w-3.5 h-3.5"></i>${esc(t("liveDemo"))}</a>` : "")
   }));
@@ -1197,7 +1242,7 @@ function openComp(id) {
   const c = PORTFOLIO_DATA.competencies.find(x => x.id === id); if (!c) return;
   openModal(modalShell({
     kicker: `<span class="text-accent">${esc(c.code)}</span><span>· ${esc(t("ccat." + c.cat))}</span>`,
-    title: esc(L(c.title)), sub: esc(L(c.project)), body: esc(L(c.evidence)), tags: c.skills, docs: docsFor("competencies", c.id), gallery: mediaFor("competencies", c.id), repo: (c.repos.find(r => !isPlaceholder(r.url)) || {}).url,
+    title: esc(L(c.title)), sub: esc(L(c.project)), body: esc(L(c.evidence)), tags: c.skills, docs: docsFor("competencies", c.id), gallery: mediaFor("competencies", c.id), vids: videosFor("competencies", c.id), repo: (c.repos.find(r => !isPlaceholder(r.url)) || {}).url,
     actions: c.repos.map(r => repoButton(r.url, r.label)).join("")
   }));
 }

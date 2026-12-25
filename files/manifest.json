@@ -485,15 +485,15 @@
  "code-haggle": {
   "file": "files/code/code-haggle.pdf",
   "thumb": "files/thumbs/code-haggle.jpg",
-  "pages": 49,
-  "kb": 776,
+  "pages": 62,
+  "kb": 928,
   "landscape": false
  },
  "code-phaser": {
   "file": "files/code/code-phaser.pdf",
   "thumb": "files/thumbs/code-phaser.jpg",
-  "pages": 6,
-  "kb": 127,
+  "pages": 11,
+  "kb": 180,
   "landscape": false
  },
  "code-chart-ends": {
@@ -586,5 +586,152 @@
   "pages": 6,
   "kb": 1219,
   "landscape": true
+ },
+ "chibi-movesets": {
+  "file": "files/urd/chibi-movesets.pdf",
+  "thumb": "files/thumbs/chibi-movesets.jpg",
+  "pages": 21,
+  "kb": 791,
+  "landscape": false
+ },
+ "chibi-stages": {
+  "file": "files/urd/chibi-stages.pdf",
+  "thumb": "files/thumbs/chibi-stages.jpg",
+  "pages": 22,
+  "kb": 596,
+  "landscape": false
+ },
+ "chibi-netcode": {
+  "file": "files/urd/chibi-netcode.pdf",
+  "thumb": "files/thumbs/chibi-netcode.jpg",
+  "pages": 99,
+  "kb": 5246,
+  "landscape": false
+ },
+ "chibi-art-reviews": {
+  "file": "files/urd/chibi-art-reviews.pdf",
+  "thumb": "files/thumbs/chibi-art-reviews.jpg",
+  "pages": 11,
+  "kb": 279,
+  "landscape": false
+ },
+ "chibi-qa-audits": {
+  "file": "files/urd/chibi-qa-audits.pdf",
+  "thumb": "files/thumbs/chibi-qa-audits.jpg",
+  "pages": 7,
+  "kb": 151,
+  "landscape": false
+ },
+ "chibi-web-docs": {
+  "file": "files/urd/chibi-web-docs.pdf",
+  "thumb": "files/thumbs/chibi-web-docs.jpg",
+  "pages": 13,
+  "kb": 390,
+  "landscape": false
+ },
+ "chibi-character-sheets": {
+  "file": "files/urd/chibi-character-sheets.pdf",
+  "thumb": "files/thumbs/chibi-character-sheets.jpg",
+  "pages": 11,
+  "kb": 3601,
+  "landscape": false
+ },
+ "chibi-stage-art": {
+  "file": "files/urd/chibi-stage-art.pdf",
+  "thumb": "files/thumbs/chibi-stage-art.jpg",
+  "pages": 8,
+  "kb": 1499,
+  "landscape": false
+ },
+ "chibi-qa-evidence": {
+  "file": "files/urd/chibi-qa-evidence.pdf",
+  "thumb": "files/thumbs/chibi-qa-evidence.jpg",
+  "pages": 18,
+  "kb": 6137,
+  "landscape": false
+ },
+ "code-chibi-full-1": {
+  "file": "files/code/code-chibi-full-1.pdf",
+  "thumb": "files/thumbs/code-chibi-full-1.jpg",
+  "pages": 141,
+  "kb": 1682,
+  "landscape": false
+ },
+ "code-chibi-full-2": {
+  "file": "files/code/code-chibi-full-2.pdf",
+  "thumb": "files/thumbs/code-chibi-full-2.jpg",
+  "pages": 116,
+  "kb": 1321,
+  "landscape": false
+ },
+ "code-chibi-full-3": {
+  "file": "files/code/code-chibi-full-3.pdf",
+  "thumb": "files/thumbs/code-chibi-full-3.jpg",
+  "pages": 127,
+  "kb": 1548,
+  "landscape": false
+ },
+ "code-chibi-full-4": {
+  "file": "files/code/code-chibi-full-4.pdf",
+  "thumb": "files/thumbs/code-chibi-full-4.jpg",
+  "pages": 110,
+  "kb": 1423,
+  "landscape": false
+ },
+ "code-chibi-full-5": {
+  "file": "files/code/code-chibi-full-5.pdf",
+  "thumb": "files/thumbs/code-chibi-full-5.jpg",
+  "pages": 114,
+  "kb": 1365,
+  "landscape": false
+ },
+ "code-chibi-full-6": {
+  "file": "files/code/code-chibi-full-6.pdf",
+  "thumb": "files/thumbs/code-chibi-full-6.jpg",
+  "pages": 135,
+  "kb": 1633,
+  "landscape": false
+ },
+ "code-chibi-full-7": {
+  "file": "files/code/code-chibi-full-7.pdf",
+  "thumb": "files/thumbs/code-chibi-full-7.jpg",
+  "pages": 135,
+  "kb": 1663,
+  "landscape": false
+ },
+ "code-chibi-full-8": {
+  "file": "files/code/code-chibi-full-8.pdf",
+  "thumb": "files/thumbs/code-chibi-full-8.jpg",
+  "pages": 133,
+  "kb": 1650,
+  "landscape": false
+ },
+ "code-chibi-full-9": {
+  "file": "files/code/code-chibi-full-9.pdf",
+  "thumb": "files/thumbs/code-chibi-full-9.jpg",
+  "pages": 23,
+  "kb": 296,
+  "landscape": false
+ },
+ "code-chibi-tools": {
+  "file": "files/code/code-chibi-tools.pdf",
+  "thumb": "files/thumbs/code-chibi-tools.jpg",
+  "pages": 127,
+  "kb": 1531,
+  "landscape": false
+ },
+ "code-weapon-brawl": {
+  "file": "files/code/code-weapon-brawl.pdf",
+  "thumb": "files/thumbs/code-weapon-brawl.jpg",
+  "pages": 82,
+  "kb": 1094,
+  "landscape": false
+ },
+ "code-furious-extra": {
+  "file": "files/code/code-furious-extra.pdf",
+  "thumb": "files/thumbs/code-furious-extra.jpg",
+  "pages": 139,
+  "kb": 1923,
+  "landscape": false
  }
 }
